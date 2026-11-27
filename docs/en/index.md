@@ -33,7 +33,7 @@ We plan to post explanatory videos of this book, recorded in Japanese, by March.
 
 ## Planned Updates
 
-If my master's thesis does not keep me too busy, I plan to add the following to the Japanese edition by the end of December.
+If my master's thesis does not keep me too busy, I plan to add the following to the Japanese edition by March.
 
 - More explanations of how the cryptographic techniques work
 
