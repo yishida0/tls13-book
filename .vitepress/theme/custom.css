@@ -333,3 +333,31 @@ html:not(.dark) blockquote .shiki span {
 .vp-doc .mermaid foreignObject p {
   line-height: 1.5;
 }
+
+:lang(en) .vp-doc table + p > em::before {
+  content: "Table " counter(table-caption) ": ";
+}
+
+:lang(en) .vp-doc p:has(> img, > svg) + p > em:only-child::before,
+:lang(en) .vp-doc .mermaid + p > em:only-child::before {
+  content: "Figure " counter(figure-caption) ": ";
+}
+
+:lang(ko) .vp-doc table + p > em::before {
+  content: "표 " counter(table-caption) " ";
+}
+
+:lang(ko) .vp-doc p:has(> img, > svg) + p > em:only-child::before,
+:lang(ko) .vp-doc .mermaid + p > em:only-child::before {
+  content: "그림 " counter(figure-caption) " ";
+}
+
+:lang(zh-CN) .vp-doc p:has(> img, > svg) + p > em:only-child::before,
+:lang(zh-CN) .vp-doc .mermaid + p > em:only-child::before {
+  content: "图" counter(figure-caption) "　";
+}
+
+:lang(zh-TW) .vp-doc p:has(> img, > svg) + p > em:only-child::before,
+:lang(zh-TW) .vp-doc .mermaid + p > em:only-child::before {
+  content: "圖" counter(figure-caption) "　";
+}
