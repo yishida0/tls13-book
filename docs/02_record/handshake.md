@@ -2,7 +2,7 @@
 
 ## Handshakeメッセージの構造
 
-ハンドシェイクに属するメッセージ（ClientHello、ServerHello、Certificateなど）は、共通のヘッダに包まれてレコードのペイロードに入ります。
+ClientHello、ServerHello、Certificateなど、ハンドシェイクに属するメッセージは、共通のヘッダに包まれてレコードのペイロードに入ります。
 
 > ```rust
 > struct {

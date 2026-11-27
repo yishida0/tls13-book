@@ -17,7 +17,7 @@
 - TLS通信ではお互い「はじめまして」の状態から始まることが多く、事前に鍵を共有しておくことは難しい
 - 通信路は安全ではないので、鍵をそのまま送る単純な共有はNG
 
-鍵を送る経路が安全でないから暗号化したいのに、暗号化するには鍵を送らなければならない。この鶏と卵の問題を鍵配送問題と呼びます。
+鍵を送る経路が安全でないから暗号化したいのに、暗号化するには鍵を送らなければなりません。この鶏と卵の問題を鍵配送問題と呼びます。
 
 ![平文で送った鍵を盗聴者が盗み見る様子](./img/5.svg)
 
@@ -83,19 +83,19 @@ DHと同じ考え方を楕円曲線という数学の上で行うのが楕円曲
 
 TLS 1.3ではECDHEによる鍵交換が標準です。使える鍵交換方式はNamed Groupと呼ばれ、[RFC 9846 §4.3.7](https://datatracker.ietf.org/doc/html/rfc9846#section-4.3.7)の`NamedGroup`で定義されています。楕円曲線を使うECDHEと、有限体上のDHの2種類に分かれています。
 
-RFC発行後に追加されたものもあり、最新の一覧は[IANAのレジストリ](https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml#tls-parameters-8)にあります。X25519MLKEM768のようなハイブリッド方式（ECDHEと耐量子KEMの組み合わせ）はそちらに載っています。
+RFC発行後に追加されたものもあり、最新の一覧は[IANAのレジストリ](https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml#tls-parameters-8)にあります。ECDHEと耐量子KEMを組み合わせた、X25519MLKEM768のようなハイブリッド方式はそちらに載っています。
 
 | Named Group | 種類 | 備考 |
 |---|---|---|
 | X25519 | 楕円曲線 | 現在最も一般的 |
-| secp256r1 (P-256) | 楕円曲線 | NIST標準曲線 |
+| secp256r1（P-256） | 楕円曲線 | NIST標準曲線 |
 | X448 | 楕円曲線 | X25519より高強度だが利用例は少ない |
 | ffdhe2048〜8192 | 有限体DH | ECDHEではないDH方式 |
 | X25519MLKEM768など | ハイブリッド | ECDHE + 耐量子KEM |
 
 *TLS 1.3で使えるNamed Groupの主なもの*
 
-本書では表1の中からX25519を選びます。X25519は多くのTLS実装が対応している楕円曲線で、[RFC 8447](https://datatracker.ietf.org/doc/html/rfc8447)がレジストリに追加したRecommended列でも`Y`が付いています。表1のX25519MLKEM768も、X25519にMLKEMを組み合わせた方式です。
+本書では表1の中からX25519を選びます。X25519は多くのTLS実装が対応している楕円曲線で、[RFC 8447](https://datatracker.ietf.org/doc/html/rfc8447)がレジストリに追加したRecommended列でも`Y`が付いています。表1のX25519MLKEM768も、X25519にML-KEMを組み合わせた方式です。
 
 ## 実装
 
@@ -105,7 +105,7 @@ RFC発行後に追加されたものもあり、最新の一覧は[IANAのレジ
 
 ### supported_groups拡張
 
-対応している鍵交換方式をサーバーに申告する拡張です。表1のうち、本書が対応するのはX25519だけなので、それを1つ入れます。
+`supported_groups`は、対応している鍵交換方式をサーバーに申告する拡張です。表1のうち、本書が対応するのはX25519だけなので、それを1つ入れます。
 
 まず`NamedGroup`の定数を`common.go`に足します。
 

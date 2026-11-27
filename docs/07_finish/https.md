@@ -27,7 +27,7 @@ type Conn interface {
 }
 ```
 
-標準ライブラリ`crypto/tls`の`tls.Conn`も、`net.Conn`と同じメソッドを持っています。暗号化と復号は`tls.Conn`の内部で行われるため、利用者はTCP接続と同じように`Write`と`Read`を呼ぶことでTLS通信を行えます。
+標準ライブラリ`crypto/tls`の`tls.Conn`も、`net.Conn`と同じメソッドを持っています。暗号化と復号は`tls.Conn`の内部で行われるため、利用者はTCP接続と同じように`Write`と`Read`を呼ぶことでTLSで通信できます。
 
 本書の`Conn`にも、`Write`、`Read`、`Close`を実装します。また、`tls13.Dial`でTLS接続を確立できるようにし、呼び出し元が暗号化や復号を意識せずに通信できる形にします。
 
@@ -148,7 +148,7 @@ func (c *Conn) Close() error {
 
 :::
 
-## 接続の設定を表す構造体を実装する
+### 接続の設定を表す構造体を実装する
 
 `client.go`を作り、接続の設定を表す`Config`構造体を定義します。
 
@@ -163,7 +163,7 @@ type Config struct {
 
 :::
 
-`ServerName`にはサーバー名を指定し、SNIの送信と証明書のホスト名検証に使います。`RootCAs`には信頼するルート証明書を指定します。`RootCAs`が`nil`の場合は、OSのルート証明書ストアを使います。
+`ServerName`にはサーバー名を指定し、SNIの送信と証明書のホスト名検証に使います。`RootCAs`には信頼するルート証明書を指定します。`RootCAs`が`nil`の場合は、OSのトラストストアを使います。
 
 ### 状態機械をConnにつなぎ替える
 

@@ -40,7 +40,7 @@ func (hs *ClientHandshakeState) VerifyCertificate() error {
 
 パッケージの利用者に公開するのは、`Dial`、`Config`、`Conn`だけです。それ以外の型、関数、定数は、名前を小文字で始まるものに変えて非公開にします。
 
-次のコードを`tool/main.go`に書き、プロジェクトのルートで実行すると、変換表`renames`にしたがって名前を変更することができます。
+次のコードを`tool/main.go`に書き、プロジェクトのルートで実行すると、変換表`renames`にしたがって名前を変更できます。
 
 :::: details tool/main.go
 

@@ -157,7 +157,6 @@ export default withMermaid(
           collapsed: false,
           items: [
             { text: "なりすましの対策とPKI", link: "/06_pki/pki" },
-            { text: "デジタル署名", link: "/06_pki/signature" },
             { text: "X.509証明書", link: "/06_pki/x509" },
             { text: "認証局と証明書チェーン", link: "/06_pki/ca" },
             { text: "TLSにおける証明書検証", link: "/06_pki/chain" },

@@ -37,13 +37,13 @@ BaseKeyにはハンドシェイク用のtraffic secretを使います。サー�
 1. 相手が正しいtraffic secretを導出していること。双方の鍵交換と鍵導出の結果が一致している
 2. 検証対象となるハンドシェイクメッセージが双方で一致していること。途中で内容が書き換えられていない
 
-CertificateVerifyもそれまでのハンドシェイクの内容を検証するメッセージですが、役割は異なります。CertificateVerifyは証明書の公開鍵に対応する秘密鍵で署名され、通信相手がその秘密鍵を持っていることを示します。一方、Finishedは鍵交換の共有秘密から導出した鍵でMAC値を計算し、鍵導出の結果とハンドシェイクの内容が一致していることを確かめます。
+CertificateVerifyもそれまでのハンドシェイクの内容を検証するメッセージですが、役割は異なります。CertificateVerifyでは、通信相手が証明書の公開鍵に対応する秘密鍵で署名し、その秘密鍵を持っていることを示します。一方、Finishedは鍵交換の共有秘密から導出した鍵でMAC値を計算し、鍵導出の結果とハンドシェイクの内容が一致していることを確かめます。
 
 ## アプリケーション鍵への切り替え
 
 クライアントとサーバーはFinishedを交換して検証し、ハンドシェイクを完了すると、アプリケーションデータを送受信できるようになります。
 
-アプリケーションデータの保護には、ハンドシェイク鍵とは別のアプリケーション鍵を使います。この鍵は、Key ScheduleでHandshake Secretの次の段にあるMain Secretから、`client_application_traffic_secret_0`と`server_application_traffic_secret_0`を導出して作ります。2つのtraffic secretの導出に使うtranscript hashには、サーバーのFinishedまでを含め、クライアントのFinishedは含めません。
+アプリケーションデータの保護には、ハンドシェイク鍵とは別のアプリケーション鍵を使います。アプリケーション鍵は、Key ScheduleでHandshake Secretの次の段にあるMain Secretから、`client_application_traffic_secret_0`と`server_application_traffic_secret_0`を導出して作ります。2つのtraffic secretの導出に使うtranscript hashには、サーバーのFinishedまでを含め、クライアントのFinishedは含めません。
 
 クライアント側の手順を並べると次のようになります。
 
@@ -137,7 +137,7 @@ func (c *Conn) writeRecord(rec *TLSPlaintext) (err error) {
 
 :::
 
-`out`フィールドが`nil`ならレコードを平文のまま送り、鍵が設定されていれば`encrypt`で暗号化して送ります。暗号化したレコードは、内側に本来の種別を持ち、外側の種別はapplication_dataになります。受信側の`readAndDecryptRecord`と同様に、送信側も鍵の有無によって処理を切り替えます。
+`writeRecord`メソッドは、`out`フィールドが`nil`ならレコードを平文のまま送り、鍵が設定されていれば`encrypt`で暗号化して送ります。暗号化したレコードは、内側に本来の種別を持ち、外側の種別はapplication_dataになります。受信側の`readAndDecryptRecord`と同様に、送信側も鍵の有無によって処理を切り替えます。
 
 ClientHelloを送る`SendClientHello`も、TCPの接続に直接書き込むのをやめ、`writeRecord`で送るように変えます。ClientHelloを送る時点では`out`フィールドが`nil`なので、ClientHelloは平文のまま送られます。
 

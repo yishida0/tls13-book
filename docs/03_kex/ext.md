@@ -30,7 +30,7 @@
 >
 > 引用元: [RFC 9846 §4.3 Extensions](https://datatracker.ietf.org/doc/html/rfc9846#section-4.3)
 
-種別と中身を持つだけの構造です。`extension_data<0..2^16-1>`はLengthを2バイトで前置する可変長データを表すので、バイト列にすると「種別2バイト + Length2バイト + 中身」になります。`Marshal`はその通りに組み立てます。
+種別と中身を持つだけの構造です。`extension_data<0..2^16-1>`はLengthを2バイトで前置する可変長データを表すので、バイト列にすると「種別2バイト + Length2バイト + 中身」になります。`Marshal`はそのとおりに組み立てます。
 
 `extension_data`の中身の構造は、拡張ごとに決まっています。本書が使う5つの拡張のうち、`server_name`は[RFC 6066 §3](https://datatracker.ietf.org/doc/html/rfc6066#section-3)が、残りの4つは[RFC 9846 §4.3](https://datatracker.ietf.org/doc/html/rfc9846#section-4.3)の各節が定義しています。図1は、本ページで実装する`server_name`拡張を例に、ClientHelloに入る20バイトを並べたものです。先頭の4バイトはどの拡張でも同じ形で、`extension_data`の中に`server_name`拡張の構造が入ります。`extension_data`の中にも長さのフィールドがあり、長さで包む形が入れ子になっています。
 
@@ -101,13 +101,7 @@ func (e Extension) Marshal() []byte {
 
 `supported_versions`は、クライアントが対応するTLSのバージョンをサーバーに伝える拡張です。対応するバージョンを優先順位の高い順に並べます。
 
-TLS 1.2までは、`legacy_version`に相当するフィールド（当時は`client_version`）に、クライアントが対応する最高バージョンを指定していました。サーバーは、提示されたバージョンと自分が対応するバージョンをもとに、通信に使用するバージョンを選択していました。
-
-この方法には、サーバーが対応していない新しいバージョンを提示されると、接続を切断してしまう場合があるという問題がありました。本来であれば、双方が対応する古いバージョンを選択して通信を続けられますが、一部のサーバーは接続を切断してしまうのです。この問題はバージョン非寛容（version intolerance）と呼ばれ、TLS 1.1やTLS 1.2への移行時から問題となっていました。
-
-そこでTLS 1.3では、`legacy_version`をTLS 1.2を表す`0x0303`に固定し、バージョン交渉を`supported_versions`拡張に移しました。TLS 1.3に対応していないサーバーでも、未知の拡張を無視することで、TLS 1.2以前のバージョンを選択できます。一方、TLS 1.3に対応するサーバーは、この拡張を確認してTLS 1.3を選択できます。
-
-つまり、TLS 1.3のバージョン交渉は、`supported_versions`拡張によって行われます。この拡張がないClientHelloではTLS 1.3を交渉できず、`legacy_version`に`0x0304`を指定してもTLS 1.3としては扱われません。
+TLS 1.2までは、クライアントが`legacy_version`にあたるフィールドで、対応する最高バージョンを伝えていました。しかし、知らない新しいバージョンを提示されると接続を切断してしまうサーバーがあり、新しいバージョンへの移行の妨げになっていました。そこでTLS 1.3は、`legacy_version`をTLS 1.2を表す`0x0303`に固定し、バージョンの交渉を`supported_versions`拡張に移しました。TLS 1.3に対応していないサーバーは未知の拡張を無視するので、TLS 1.2以前のバージョンで通信を続けられます。`supported_versions`拡張がないClientHelloでは、TLS 1.3を交渉できません。
 
 > ```c
 > struct {
@@ -138,13 +132,13 @@ func SupportedVersionsExtension() Extension {
 
 ### server_name
 
-接続先のホスト名をサーバーに伝える拡張です。SNI（Server Name Indication）とも呼ばれます。
+`server_name`は、接続先のホスト名をサーバーに伝える拡張です。SNI（Server Name Indication）とも呼ばれます。
 
 1つのIPアドレスで複数のWebサイトを提供している場合、サーバーはどのサイト宛の接続なのかを判断する必要があります。
 
 HTTPには接続先のホスト名を伝える`Host`ヘッダがありますが、HTTPのリクエストが送られるのはTLSの接続が確立された後です。そのため、TLSのハンドシェイク中には`Host`ヘッダを利用できません。
 
-そこで、`server_name`拡張を使い、TLSのハンドシェイクの段階で接続先のホスト名をサーバーに伝えます。
+そこで、クライアントは`server_name`拡張を使い、TLSのハンドシェイクの段階で接続先のホスト名をサーバーに伝えます。
 
 > ```c
 > struct {
@@ -167,7 +161,7 @@ HTTPには接続先のホスト名を伝える`Host`ヘッダがありますが�
 >
 > 引用元: [RFC 6066 §3 Server Name Indication](https://datatracker.ietf.org/doc/html/rfc6066#section-3)
 
-`ServerName`は「名前の種別1バイト + ホスト名」です。種別は`host_name(0)`しか定義されていないので0を直接書きます。それを`ServerNameList`として2バイトのLengthで包みます。
+`ServerName`は「名前の種別1バイト + ホスト名」です。種別は`host_name(0)`しか定義されていないので0を直接書きます。組み立てた`ServerName`を、`ServerNameList`として2バイトのLengthで包みます。
 
 ::: code-group
 

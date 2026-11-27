@@ -146,13 +146,13 @@ func handshakeBodyLen(buf []byte) (bodyLen int) {
 
 :::
 
-ハンドシェイクメッセージのヘッダは、1バイトの種別と3バイトの本体の長さから成る4バイトです。`hasCompleteHandshake`は、ヘッダが示す本体の長さを使って、バッファの先頭にメッセージ全体がそろっているかを確かめます。`readHandshake`は、次の順に処理します。
+ハンドシェイクメッセージのヘッダは、1バイトの種別と3バイトの本体の長さから成る4バイトです。`hasCompleteHandshake`は、ヘッダが示す本体の長さを使って、バッファの先頭にメッセージ全体が揃っているかを確かめます。`readHandshake`は、次の順に処理します。
 
-1. `hasCompleteHandshake`で、`handshakeBuf`にメッセージ全体がそろっているかを確かめます。そろっていれば4に進みます
-2. `readAndDecryptRecord`でレコードを1つ読み、必要に応じて復号します。種別がhandshake以外ならエラーを返します
-3. レコードの中身を`handshakeBuf`の末尾に追加し、1に戻ります
-4. `handshakeBuf`の先頭から`n`バイトを`raw`として切り出し、その部分をバッファから除きます
-5. `UnmarshalHandshake`で`raw`をパースし、`msg`と`raw`を返します
+1. `hasCompleteHandshake`で、`handshakeBuf`にメッセージ全体が揃っているかを確かめます。揃っていれば4に進みます。
+2. `readAndDecryptRecord`でレコードを1つ読み、鍵があれば復号します。種別がhandshake以外ならエラーを返します。
+3. レコードの中身を`handshakeBuf`の末尾に追加し、1に戻ります。
+4. `handshakeBuf`の先頭から`n`バイトを`raw`として切り出し、その部分をバッファから除きます。
+5. `UnmarshalHandshake`で`raw`をパースし、`msg`と`raw`を返します。
 
 ## 本ページで書いたコード
 

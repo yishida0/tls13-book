@@ -80,7 +80,7 @@ Key Scheduleの図を、上から順にGoの関数にします。
 
 ### Transcript Hashを計算する
 
-`transcript`は、送受信したHandshakeメッセージを`write`で書き足し、`sum`でその時点のハッシュを返します。`hash.Hash`の`Sum`は状態を変えないので、`sum`を呼んだ後も`write`を続けられます。
+`transcript`は、送受信したハンドシェイクメッセージを`write`で書き足し、`sum`でその時点のハッシュを返します。`hash.Hash`の`Sum`は状態を変えないので、`sum`を呼んだ後も`write`を続けられます。
 
 Transcript Hashは、ハンドシェイクの途中で何度も必要になります。ハンドシェイク鍵の導出ではServerHelloまで、サーバーのFinishedの検証ではCertificateVerifyまでというように、同じメッセージ列の先頭から途中までのハッシュを、時点を変えて使います。メッセージを溜めておいて毎回まとめてハッシュ化しても同じ値になりますが、SHA-256はデータを何回かに分けて入力しても、まとめて入力したときと同じハッシュ値を返します。そのため、メッセージを届いた順に`Write`でハッシュ関数へ入力していけば、メッセージ全体を持ち続けずに済み、先頭から計算し直す必要もありません。Goの`crypto/tls`も同じ方式です。
 
@@ -138,7 +138,7 @@ func deriveSecret(secret []byte, label string, transcriptHash []byte) []byte {
 
 ### 各段の秘密を導出する
 
-`deriveEarlySecret`、`deriveHandshakeSecret`、`deriveMainSecret`は、図のEarly Secret、Handshake Secret、Main Secretの段に対応します。Handshake SecretとMain Secretは、上の段の秘密から`"derived"`で作った値をsaltにしてExtractします。`"derived"`の`Messages`は空なので、`context`には空のバイト列のSHA-256を渡します。
+`deriveEarlySecret`、`deriveHandshakeSecret`、`deriveMainSecret`は、[Key Scheduleの図](/04_keysched/schedule#導出ツリーの全体像)のEarly Secret、Handshake Secret、Main Secretの段に対応します。Handshake SecretとMain Secretは、上の段の秘密から`"derived"`で作った値をsaltにしてExtractします。`"derived"`の`Messages`は空なので、`context`には空のバイト列のSHA-256を渡します。
 
 ::: code-group
 

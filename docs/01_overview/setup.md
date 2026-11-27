@@ -4,7 +4,7 @@
 
 ## Goのインストール
 
-Go 1.24以上で動きます。本書では、セキュリティの修正が入ったGo 1.27.3を使います。以下のコマンドでインストールできます。パッケージマネージャーを使わない場合は、[公式のインストール手順](https://go.dev/doc/install)に従ってインストーラを利用します。
+本書のコードはGo 1.24以上で動きます。本書では、セキュリティの修正が入ったGo 1.27.3を使います。以下のコマンドでインストールできます。パッケージマネージャーを使わない場合は、[公式のインストール手順](https://go.dev/doc/install)に従ってインストーラを利用します。
 
 ::: code-group
 
@@ -52,7 +52,7 @@ go: creating new go.mod: module tls13
 
 本書では、既存のファイルにコードを足す断片から`import`の変更を省くことがあります。Goの拡張機能を使うと、保存時にコードの整形とimportの整理が自動的に行われるため、あらかじめ設定しておくことをおすすめします。
 
-VS Codeを使う場合は、[Go拡張（`golang.go`）](https://marketplace.visualstudio.com/items?itemName=golang.Go)をインストールしてください。ほかのエディタを使用する場合は、Goの公式言語サーバーであるgoplsの[ドキュメント](https://go.dev/gopls/)を参考に、保存時にコードの整形とimportの整理が行われるよう設定してください。
+VS Codeを使う場合は、[Go拡張（`golang.go`）](https://marketplace.visualstudio.com/items?itemName=golang.Go)をインストールしてください。ほかのエディタを使用する場合は、Goの公式言語サーバーである[goplsのドキュメント](https://go.dev/gopls/)を参考に、保存時にコードの整形とimportの整理が行われるよう設定してください。
 
 ## 動作確認
 

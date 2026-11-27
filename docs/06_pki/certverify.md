@@ -8,7 +8,7 @@
 
 本書で扱うのはサーバー認証であり、クライアント認証には対応していません。受け入れる署名方式は、RSA-PSSの3種類とECDSAの2種類です。
 
-ただし、ECDSAの署名方式で指定された曲線と、サーバー証明書の公開鍵の曲線が一致するかどうかの確認は省略しています。そのため、署名自体は正しくても、[RFC 9846 §4.3.3](https://datatracker.ietf.org/doc/html/rfc9846#section-4.3.3)で定められた曲線と署名方式の組み合わせに反する署名を受け入れる可能性があります。
+ただし、ECDSAの署名方式で指定された曲線と、サーバー証明書の公開鍵の曲線が一致するかどうかの確認は省略しています。そのため本書のクライアントは、署名自体は正しくても[RFC 9846 §4.3.3](https://datatracker.ietf.org/doc/html/rfc9846#section-4.3.3)で定められた曲線と署名方式の組み合わせに反する署名を受け入れる可能性があります。
 
 :::
 
@@ -221,7 +221,7 @@ func (hs *ClientHandshakeState) VerifyCertificateVerify() error {
 
 ## 動かす
 
-`cmd/main.go`で証明書チェーンとCertificateVerifyを検証し、受け取った証明書、検証に成功した証明書チェーン、署名の検証結果を表示します。`NewClientHandshakeState`には`roots`として`nil`を渡し、OSのルート証明書ストアを利用します。
+`cmd/main.go`で証明書チェーンとCertificateVerifyを検証し、受け取った証明書、検証に成功した証明書チェーン、署名の検証結果を表示します。`NewClientHandshakeState`には`roots`として`nil`を渡し、OSのトラストストアを利用します。
 
 ::: code-group
 
