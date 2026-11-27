@@ -21,7 +21,7 @@
 
 > A number of TLS messages contain tag-length-value encoded extensions structures.
 >
-> ```c
+> ```rust
 > struct {
 >     ExtensionType extension_type;
 >     opaque extension_data<0..2^16-1>;
@@ -103,7 +103,7 @@ func (e Extension) Marshal() []byte {
 
 TLS 1.2までは、クライアントが`legacy_version`にあたるフィールドで、対応する最高バージョンを伝えていました。しかし、知らない新しいバージョンを提示されると接続を切断してしまうサーバーがあり、新しいバージョンへの移行の妨げになっていました。そこでTLS 1.3は、`legacy_version`をTLS 1.2を表す`0x0303`に固定し、バージョンの交渉を`supported_versions`拡張に移しました。TLS 1.3に対応していないサーバーは未知の拡張を無視するので、TLS 1.2以前のバージョンで通信を続けられます。`supported_versions`拡張がないClientHelloでは、TLS 1.3を交渉できません。
 
-> ```c
+> ```rust
 > struct {
 >     select (Handshake.msg_type) {
 >         case client_hello:
@@ -140,7 +140,7 @@ HTTPには接続先のホスト名を伝える`Host`ヘッダがありますが�
 
 そこで、クライアントは`server_name`拡張を使い、TLSのハンドシェイクの段階で接続先のホスト名をサーバーに伝えます。
 
-> ```c
+> ```rust
 > struct {
 >     NameType name_type;
 >     select (name_type) {
@@ -180,9 +180,9 @@ func ServerNameExtension(name string) Extension {
 
 署名や証明書の検証については第6章で説明します。ここでは、クライアントがデジタル署名の検証に利用できる署名方式を一覧にして送るもの、と考えてください。
 
-構造は`supported_groups`と同様で、対応する署名方式を複数並べます。サーバーはこの情報をもとに、ハンドシェイクで使用する署名方式を選択します。
+構造は、対応する署名方式を複数並べたリストです。サーバーはこの情報をもとに、ハンドシェイクで使用する署名方式を選択します。
 
-> ```c
+> ```rust
 > struct {
 >     SignatureScheme supported_signature_algorithms<2..2^16-2>;
 > } SignatureSchemeList;

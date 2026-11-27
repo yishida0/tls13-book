@@ -18,7 +18,7 @@
 ## Certificateメッセージの構造
 
 証明書チェーンを送るCertificateメッセージの構造は、RFC 9846で次のように定義されています。
-> ```c
+> ```rust
 > struct {
 >     opaque certificate_request_context<0..2^8-1>;
 >     CertificateEntry certificate_list<0..2^24-1>;

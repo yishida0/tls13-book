@@ -25,7 +25,7 @@ TLSCiphertext
 
 TLSCiphertext的結構在RFC中定義如下。
 
-> ```c
+> ```rust
 > struct {
 >     ContentType opaque_type = application_data; /* 23 */
 >     ProtocolVersion legacy_record_version = 0x0303; /* TLS v1.2 */
@@ -47,7 +47,7 @@ TLSCiphertext與TLSPlaintext的欄位名稱與意義不同，但標頭與酬載�
 
 TLSInnerPlaintext的結構在RFC中定義如下。由於外層的`opaque_type`固定為23，實際資料的類型放在TLSInnerPlaintext之中。
 
-> ```c
+> ```rust
 > struct {
 >     opaque content[TLSPlaintext.length];
 >     ContentType type;

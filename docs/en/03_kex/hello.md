@@ -21,7 +21,7 @@ To create that key, the client and the server exchange public keys through Clien
 
 Let's start with the structure of ClientHello. The RFC defines ClientHello as follows.
 
-> ```c
+> ```rust
 > struct {
 >     ProtocolVersion legacy_version = 0x0303;    /* TLS v1.2 */
 >     Random random;
@@ -65,7 +65,7 @@ Applying this to the six fields of ClientHello, four of them have a length: `leg
 | `legacy_session_id` | The identifier used for session resumption in TLS 1.2. In TLS 1.3, resumption was merged into PSK, and this field has no role | Length 0 (compatibility mode not used) |
 | `cipher_suites` | Lists the record protection algorithm and the hash function used with HKDF, in order of preference | Only `TLS_AES_128_GCM_SHA256` |
 | `legacy_compression_methods` | The list of compression methods in TLS 1.2 and earlier. TLS 1.3 removed compression itself | `{0}` (null compression) |
-| `extensions` | All real negotiation happens here. Besides declaring the version, key exchange method, and signature schemes, the public key and the destination are also sent here | Five extensions (next page) |
+| `extensions` | All real negotiation happens here. Besides declaring the version, key exchange method, and signature schemes, the public key and the destination are also sent here | Five extensions ([Implementing Extensions](/en/03_kex/ext), [The Key Distribution Problem and Key Exchange](/en/03_kex/dh)) |
 
 *Each ClientHello field and the value this book sets*
 

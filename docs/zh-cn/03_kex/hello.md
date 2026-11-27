@@ -21,7 +21,7 @@ TLS通信有时是在客户端和服务器彼此一无所知的状态下开始�
 
 我们马上从ClientHello的结构开始看。RFC中ClientHello的定义如下。
 
-> ```c
+> ```rust
 > struct {
 >     ProtocolVersion legacy_version = 0x0303;    /* TLS v1.2 */
 >     Random random;
@@ -69,7 +69,7 @@ ClientHello的struct中一个长度字段都没有写，但实际的字节序列
 | `legacy_session_id` | TLS 1.2中用于会话恢复的标识符。TLS 1.3中会话恢复已并入PSK，此字段没有作用 | 长度0（不使用兼容模式） |
 | `cipher_suites` | 按优先级从高到低排列记录保护的算法和HKDF使用的哈希函数 | 仅`TLS_AES_128_GCM_SHA256` |
 | `legacy_compression_methods` | TLS 1.2及更早版本的压缩方式列表。TLS 1.3废除了压缩本身 | `{0}`（null压缩） |
-| `extensions` | 实质性的协商全部在这里进行。除了申报版本、密钥交换方式、签名方式之外，公钥和连接目标也在这里发送 | 5个扩展（下一页） |
+| `extensions` | 实质性的协商全部在这里进行。除了申报版本、密钥交换方式、签名方式之外，公钥和连接目标也在这里发送 | 5个扩展（[实现Extension（扩展）](/zh-cn/03_kex/ext)、[密钥分发问题与密钥交换](/zh-cn/03_kex/dh)） |
 
 *ClientHello的各字段与本书填入的值*
 

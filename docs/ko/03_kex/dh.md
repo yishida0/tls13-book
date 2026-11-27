@@ -122,7 +122,7 @@ const X25519 NamedGroup = 0x001d
 
 확장의 내용은 RFC에서 다음과 같이 정의되어 있습니다.
 
-> ```c
+> ```rust
 > struct {
 >     NamedGroup named_group_list<2..2^16-1>;
 > } NamedGroupList;
@@ -147,14 +147,14 @@ func SupportedGroupsExtension() Extension {
 
 ### key_share 확장
 
-> ```c
+> ```rust
 > struct {
 >     NamedGroup group;
 >     opaque key_exchange<1..2^16-1>;
 > } KeyShareEntry;
 > ```
 >
-> ```c
+> ```rust
 > struct {
 >     KeyShareEntry client_shares<0..2^16-1>;
 > } KeyShareClientHello;

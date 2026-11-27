@@ -21,7 +21,7 @@ TLS 통신은 클라이언트와 서버가 서로에 대해 아무것도 모르�
 
 바로 ClientHello의 구조부터 살펴봅시다. RFC에서 ClientHello의 정의는 다음과 같습니다.
 
-> ```c
+> ```rust
 > struct {
 >     ProtocolVersion legacy_version = 0x0303;    /* TLS v1.2 */
 >     Random random;
@@ -69,7 +69,7 @@ ClientHello의 6개 필드에 적용하면, 길이가 들어가는 것은 `legac
 | `legacy_session_id` | TLS 1.2의 세션 재개에 쓰던 식별자. TLS 1.3에서는 재개가 PSK로 통합되어 이 필드에는 역할이 없다 | 길이 0(호환 모드를 사용하지 않음) |
 | `cipher_suites` | 레코드 보호 알고리즘과 HKDF에서 사용하는 해시 함수를 우선순위가 높은 순으로 나열한다 | `TLS_AES_128_GCM_SHA256`만 |
 | `legacy_compression_methods` | TLS 1.2 이전의 압축 방식 목록. TLS 1.3에서는 압축 자체가 폐지되었다 | `{0}`(null 압축) |
-| `extensions` | 실질적인 협상은 모두 여기서 한다. 버전, 키 교환 방식, 서명 방식의 신고에 더해 공개키와 접속 대상도 여기서 보낸다 | 5개의 확장(다음 페이지) |
+| `extensions` | 실질적인 협상은 모두 여기서 한다. 버전, 키 교환 방식, 서명 방식의 신고에 더해 공개키와 접속 대상도 여기서 보낸다 | 5개의 확장([Extension(확장) 구현하기](/ko/03_kex/ext), [키 배송 문제와 키 교환](/ko/03_kex/dh)) |
 
 *ClientHello의 각 필드와 이 책에서 넣는 값*
 

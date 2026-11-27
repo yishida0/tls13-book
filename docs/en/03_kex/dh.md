@@ -120,7 +120,7 @@ const X25519 NamedGroup = 0x001d
 
 The RFC defines the contents of the extension as follows.
 
-> ```c
+> ```rust
 > struct {
 >     NamedGroup named_group_list<2..2^16-1>;
 > } NamedGroupList;
@@ -145,14 +145,14 @@ What we list here is only the list of "usable methods." Which of them we actuall
 
 ### The key_share Extension
 
-> ```c
+> ```rust
 > struct {
 >     NamedGroup group;
 >     opaque key_exchange<1..2^16-1>;
 > } KeyShareEntry;
 > ```
 >
-> ```c
+> ```rust
 > struct {
 >     KeyShareEntry client_shares<0..2^16-1>;
 > } KeyShareClientHello;

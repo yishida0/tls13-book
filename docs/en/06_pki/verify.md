@@ -18,7 +18,7 @@ The goal of this book is to understand the basic flow of certificate verificatio
 ## Structure of the Certificate Message
 
 RFC 9846 defines the structure of the Certificate message, which carries the certificate chain, as follows.
-> ```c
+> ```rust
 > struct {
 >     opaque certificate_request_context<0..2^8-1>;
 >     CertificateEntry certificate_list<0..2^24-1>;

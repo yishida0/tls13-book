@@ -25,7 +25,7 @@ TLSCiphertext
 
 The RFC defines the structure of TLSCiphertext as follows.
 
-> ```c
+> ```rust
 > struct {
 >     ContentType opaque_type = application_data; /* 23 */
 >     ProtocolVersion legacy_record_version = 0x0303; /* TLS v1.2 */
@@ -47,7 +47,7 @@ Because the byte structure is the same, we can use `ReadRecord` and `TLSPlaintex
 
 The RFC defines the structure of TLSInnerPlaintext as follows. Because the outer `opaque_type` is always 23, the actual type of the data goes inside TLSInnerPlaintext.
 
-> ```c
+> ```rust
 > struct {
 >     opaque content[TLSPlaintext.length];
 >     ContentType type;

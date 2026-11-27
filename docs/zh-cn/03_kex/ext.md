@@ -21,7 +21,7 @@ RFC对扩展的容器定义如下。
 
 > A number of TLS messages contain tag-length-value encoded extensions structures.
 >
-> ```c
+> ```rust
 > struct {
 >     ExtensionType extension_type;
 >     opaque extension_data<0..2^16-1>;
@@ -103,7 +103,7 @@ func (e Extension) Marshal() []byte {
 
 在TLS 1.2之前，客户端通过相当于`legacy_version`的字段传达自己支持的最高版本。但是，有些服务器一旦收到不认识的新版本就会断开连接，这阻碍了向新版本的迁移。因此，TLS 1.3将`legacy_version`固定为表示TLS 1.2的`0x0303`，并把版本协商移到了`supported_versions`扩展中。不支持TLS 1.3的服务器会忽略未知的扩展，因此可以用TLS 1.2及更早的版本继续通信。没有`supported_versions`扩展的ClientHello无法协商TLS 1.3。
 
-> ```c
+> ```rust
 > struct {
 >     select (Handshake.msg_type) {
 >         case client_hello:
@@ -140,7 +140,7 @@ HTTP中有传达连接目标主机名的`Host`头部，但HTTP请求是在TLS连
 
 于是，客户端使用`server_name`扩展，在TLS握手阶段就把连接目标的主机名告诉服务器。
 
-> ```c
+> ```rust
 > struct {
 >     NameType name_type;
 >     select (name_type) {
@@ -180,9 +180,9 @@ func ServerNameExtension(name string) Extension {
 
 签名和证书的验证将在第6章说明。这里可以把它理解为：客户端把自己验证数字签名时可用的签名方式列成一览发送出去。
 
-其结构与`supported_groups`相同，排列多个所支持的签名方式。服务器根据这些信息选择握手中使用的签名方式。
+其结构是排列多个所支持的签名方式的列表。服务器根据这些信息选择握手中使用的签名方式。
 
-> ```c
+> ```rust
 > struct {
 >     SignatureScheme supported_signature_algorithms<2..2^16-2>;
 > } SignatureSchemeList;

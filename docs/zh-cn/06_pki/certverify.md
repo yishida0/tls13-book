@@ -16,7 +16,7 @@
 
 CertificateVerify是用于发送数字签名的消息，该签名由与服务器证书公钥对应的私钥生成。
 
-> ```c
+> ```rust
 > struct {
 >     SignatureScheme algorithm;
 >     opaque signature<0..2^16-1>;

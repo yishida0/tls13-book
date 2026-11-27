@@ -16,7 +16,7 @@ However, we skip checking whether the curve specified by the ECDSA signature sch
 
 CertificateVerify is a message that carries a digital signature created with the private key that matches the public key in the server certificate.
 
-> ```c
+> ```rust
 > struct {
 >     SignatureScheme algorithm;
 >     opaque signature<0..2^16-1>;

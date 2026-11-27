@@ -6,7 +6,7 @@ On this page, we parse the ServerHello received from the server and check the se
 
 The RFC defines ServerHello as follows.
 
-> ```c
+> ```rust
 > struct {
 >     ProtocolVersion legacy_version = 0x0303;    /* TLS v1.2 */
 >     Random random;

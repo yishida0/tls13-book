@@ -6,7 +6,7 @@
 
 ServerHello는 RFC에서 다음과 같이 정의되어 있습니다.
 
-> ```c
+> ```rust
 > struct {
 >     ProtocolVersion legacy_version = 0x0303;    /* TLS v1.2 */
 >     Random random;

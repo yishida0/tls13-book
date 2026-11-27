@@ -18,7 +18,7 @@
 ## Certificate消息的结构
 
 用于发送证书链的Certificate消息的结构，在RFC 9846中定义如下。
-> ```c
+> ```rust
 > struct {
 >     opaque certificate_request_context<0..2^8-1>;
 >     CertificateEntry certificate_list<0..2^24-1>;

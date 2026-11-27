@@ -21,7 +21,7 @@ TLSの通信は、クライアントとサーバーが互いに何も知らな�
 
 早速ClientHelloの構造から見て行きましょう。RFCにおけるClientHelloの定義は以下のとおりです。
 
-> ```c
+> ```rust
 > struct {
 >     ProtocolVersion legacy_version = 0x0303;    /* TLS v1.2 */
 >     Random random;
@@ -69,7 +69,7 @@ ClientHelloの6つのフィールドに当てはめると、長さが入るの�
 | `legacy_session_id` | TLS 1.2のセッション再開に使っていた識別子。TLS 1.3では再開がPSKに統合され、このフィールドに役目はない | 長さ0（互換モードを使わない） |
 | `cipher_suites` | レコード保護のアルゴリズムと、HKDFで使うハッシュ関数を優先度の高い順に並べる | `TLS_AES_128_GCM_SHA256`のみ |
 | `legacy_compression_methods` | TLS 1.2以前の圧縮方式の一覧。TLS 1.3では圧縮そのものが廃止された | `{0}`（null圧縮） |
-| `extensions` | 実質的な交渉はすべてここ。バージョン、鍵交換方式、署名方式の申告に加え、公開鍵と接続先もここで送る | 5つの拡張（次のページ） |
+| `extensions` | 実質的な交渉はすべてここ。バージョン、鍵交換方式、署名方式の申告に加え、公開鍵と接続先もここで送る | 5つの拡張（[Extension（拡張）を実装する](/03_kex/ext)、[鍵配送問題と鍵交換](/03_kex/dh)） |
 
 *ClientHelloの各フィールドと本書で入れる値*
 

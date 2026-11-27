@@ -16,7 +16,7 @@
 
 CertificateVerifyは、サーバー証明書の公開鍵に対応する秘密鍵で作成したデジタル署名を送るメッセージです。
 
-> ```c
+> ```rust
 > struct {
 >     SignatureScheme algorithm;
 >     opaque signature<0..2^16-1>;

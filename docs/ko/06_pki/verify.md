@@ -18,7 +18,7 @@
 ## Certificate 메시지의 구조
 
 인증서 체인을 보내는 Certificate 메시지의 구조는 RFC 9846에서 다음과 같이 정의되어 있습니다.
-> ```c
+> ```rust
 > struct {
 >     opaque certificate_request_context<0..2^8-1>;
 >     CertificateEntry certificate_list<0..2^24-1>;

@@ -21,7 +21,7 @@ The RFC defines the container for an extension as follows.
 
 > A number of TLS messages contain tag-length-value encoded extensions structures.
 >
-> ```c
+> ```rust
 > struct {
 >     ExtensionType extension_type;
 >     opaque extension_data<0..2^16-1>;
@@ -103,7 +103,7 @@ What remains are the functions that build the contents of `extension_data`. We w
 
 Up to TLS 1.2, the client told the server the highest version it supported in the field corresponding to `legacy_version`. However, some servers dropped the connection when offered a new version they did not know, which hindered migration to new versions. So TLS 1.3 fixed `legacy_version` to `0x0303`, which means TLS 1.2, and moved version negotiation to the `supported_versions` extension. Servers that do not support TLS 1.3 ignore unknown extensions, so they can continue communicating with TLS 1.2 or earlier. A ClientHello without the `supported_versions` extension cannot negotiate TLS 1.3.
 
-> ```c
+> ```rust
 > struct {
 >     select (Handshake.msg_type) {
 >         case client_hello:
@@ -140,7 +140,7 @@ HTTP has a `Host` header that conveys the destination host name, but the HTTP re
 
 So the client uses the `server_name` extension to tell the server the destination host name during the TLS handshake.
 
-> ```c
+> ```rust
 > struct {
 >     NameType name_type;
 >     select (name_type) {
@@ -180,9 +180,9 @@ func ServerNameExtension(name string) Extension {
 
 Signatures and certificate verification are explained in Chapter 6. For now, think of it as a list of the signature schemes the client can use to verify digital signatures.
 
-The structure is the same as `supported_groups`: it lists multiple supported signature schemes. Based on this information, the server selects the signature scheme to use in the handshake.
+The structure is a list of multiple supported signature schemes. Based on this information, the server selects the signature scheme to use in the handshake.
 
-> ```c
+> ```rust
 > struct {
 >     SignatureScheme supported_signature_algorithms<2..2^16-2>;
 > } SignatureSchemeList;

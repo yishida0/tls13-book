@@ -18,7 +18,7 @@
 ## Certificate訊息的結構
 
 傳送憑證鏈的Certificate訊息，其結構在RFC 9846中定義如下。
-> ```c
+> ```rust
 > struct {
 >     opaque certificate_request_context<0..2^8-1>;
 >     CertificateEntry certificate_list<0..2^24-1>;

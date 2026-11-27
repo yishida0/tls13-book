@@ -21,7 +21,7 @@
 
 > A number of TLS messages contain tag-length-value encoded extensions structures.
 >
-> ```c
+> ```rust
 > struct {
 >     ExtensionType extension_type;
 >     opaque extension_data<0..2^16-1>;
@@ -103,7 +103,7 @@ func (e Extension) Marshal() []byte {
 
 到TLS 1.2為止，用戶端是以相當於`legacy_version`的欄位傳達所支援的最高版本。然而，有些伺服器在收到不認識的新版本時會切斷連線，阻礙了向新版本的移轉。因此TLS 1.3將`legacy_version`固定為代表TLS 1.2的`0x0303`，並將版本協商移到`supported_versions`擴充。不支援TLS 1.3的伺服器會忽略未知的擴充，因此可以繼續以TLS 1.2以前的版本通訊。沒有`supported_versions`擴充的ClientHello無法協商TLS 1.3。
 
-> ```c
+> ```rust
 > struct {
 >     select (Handshake.msg_type) {
 >         case client_hello:
@@ -140,7 +140,7 @@ HTTP有傳達連線目標主機名稱的`Host`標頭，但HTTP請求要在TLS連
 
 於是，用戶端使用`server_name`擴充，在TLS交握的階段就將連線目標的主機名稱告知伺服器。
 
-> ```c
+> ```rust
 > struct {
 >     NameType name_type;
 >     select (name_type) {
@@ -180,9 +180,9 @@ func ServerNameExtension(name string) Extension {
 
 簽章與憑證的驗證會在第6章說明。這裡請把它想成是：用戶端將自己可用於驗證數位簽章的簽章方式列成清單後傳送出去。
 
-結構與`supported_groups`相同，排列多個支援的簽章方式。伺服器根據這項資訊，選擇交握中要使用的簽章方式。
+結構是排列多個支援的簽章方式的清單。伺服器根據這項資訊，選擇交握中要使用的簽章方式。
 
-> ```c
+> ```rust
 > struct {
 >     SignatureScheme supported_signature_algorithms<2..2^16-2>;
 > } SignatureSchemeList;

@@ -16,7 +16,7 @@
 
 CertificateVerify는 서버 인증서의 공개키에 대응하는 개인키로 작성한 디지털 서명을 보내는 메시지입니다.
 
-> ```c
+> ```rust
 > struct {
 >     SignatureScheme algorithm;
 >     opaque signature<0..2^16-1>;

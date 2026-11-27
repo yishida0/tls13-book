@@ -21,7 +21,7 @@
 
 > A number of TLS messages contain tag-length-value encoded extensions structures.
 >
-> ```c
+> ```rust
 > struct {
 >     ExtensionType extension_type;
 >     opaque extension_data<0..2^16-1>;
@@ -103,7 +103,7 @@ func (e Extension) Marshal() []byte {
 
 TLS 1.2까지는 클라이언트가 `legacy_version`에 해당하는 필드로 지원하는 최고 버전을 알렸습니다. 그러나 모르는 새 버전을 제시받으면 연결을 끊어 버리는 서버가 있어, 새 버전으로의 이행에 걸림돌이 되었습니다. 그래서 TLS 1.3은 `legacy_version`을 TLS 1.2를 나타내는 `0x0303`으로 고정하고, 버전 협상을 `supported_versions` 확장으로 옮겼습니다. TLS 1.3을 지원하지 않는 서버는 알 수 없는 확장을 무시하므로, TLS 1.2 이전 버전으로 통신을 계속할 수 있습니다. `supported_versions` 확장이 없는 ClientHello로는 TLS 1.3을 협상할 수 없습니다.
 
-> ```c
+> ```rust
 > struct {
 >     select (Handshake.msg_type) {
 >         case client_hello:
@@ -140,7 +140,7 @@ HTTP에는 접속 대상의 호스트 이름을 알리는 `Host` 헤더가 있�
 
 그래서 클라이언트는 `server_name` 확장을 사용해, TLS 핸드셰이크 단계에서 접속 대상의 호스트 이름을 서버에 알립니다.
 
-> ```c
+> ```rust
 > struct {
 >     NameType name_type;
 >     select (name_type) {
@@ -180,9 +180,9 @@ func ServerNameExtension(name string) Extension {
 
 서명과 인증서의 검증에 대해서는 제6장에서 설명합니다. 여기서는 클라이언트가 디지털 서명 검증에 이용할 수 있는 서명 방식을 목록으로 만들어 보내는 것이라고 생각하세요.
 
-구조는 `supported_groups`와 같으며, 지원하는 서명 방식을 여러 개 나열합니다. 서버는 이 정보를 바탕으로 핸드셰이크에서 사용할 서명 방식을 선택합니다.
+구조는 지원하는 서명 방식을 여러 개 나열한 리스트입니다. 서버는 이 정보를 바탕으로 핸드셰이크에서 사용할 서명 방식을 선택합니다.
 
-> ```c
+> ```rust
 > struct {
 >     SignatureScheme supported_signature_algorithms<2..2^16-2>;
 > } SignatureSchemeList;

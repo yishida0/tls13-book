@@ -16,7 +16,7 @@
 
 CertificateVerify是傳送以對應伺服器憑證公開金鑰的私密金鑰所產生之數位簽章的訊息。
 
-> ```c
+> ```rust
 > struct {
 >     SignatureScheme algorithm;
 >     opaque signature<0..2^16-1>;
