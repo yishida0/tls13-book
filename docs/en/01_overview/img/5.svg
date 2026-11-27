@@ -7,8 +7,8 @@
   </defs>
   <rect width="3084" height="908" fill="#ffffff"/>
   <rect x="23.5" y="25.5" width="3027" height="851" fill="none" stroke="#000000" stroke-width="3.5" stroke-dasharray="13.5 11.3"/>
-  <rect x="22" y="22" width="1183" height="124" fill="#595959"/>
-  <text x="613.5" y="104.7" fill="#ffffff" text-anchor="middle" font-size="57.6" font-weight="700">Tampering by a man-in-the-middle attack</text>
+  <rect x="22" y="22" width="1440" height="124" fill="#595959"/>
+  <text x="742" y="104.7" fill="#ffffff" text-anchor="middle" font-size="57.6" font-weight="700">Tampering by a man-in-the-middle attack</text>
   <path d="M 434 423.5 L 2498 423.5" fill="none" stroke="#b7b7b7" stroke-width="14.5" stroke-linejoin="miter"/>
   <path d="M 2561 423.5 L 2471 455.5 L 2496.2 423.5 L 2471 391.5 Z" fill="#b7b7b7"/>
   <use href="#computer" x="195" y="329" width="237" height="188.8"/>
@@ -21,7 +21,7 @@
   <text x="2495" y="241" fill="#1a1a1a" text-anchor="middle" font-size="64">Send 8000 yen to X</text>
   <use href="#thief-grin" x="656" y="497" width="232" height="239.2"/>
   <path d="M 904 584 L 1037 584 L 1037 528 L 1148.5 639.5 L 1037 751 L 1037 695 L 904 695 Z" fill="#c00000"/>
-  <text x="1021" y="660.5" fill="#ffffff" text-anchor="middle" font-size="59.8" font-weight="700">Tamper</text>
+  <text x="1018" y="657" fill="#ffffff" text-anchor="middle" font-size="48" font-weight="700">Tamper</text>
   <rect x="650" y="722" width="278.5" height="95.5" rx="13" fill="#ffffff" stroke="#000000" stroke-width="4"/>
   <text x="789.2" y="792.4" fill="#1a1a1a" text-anchor="middle" font-size="63">Attacker</text>
 </svg>

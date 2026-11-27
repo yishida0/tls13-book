@@ -12,7 +12,7 @@
   <rect width="3116" height="892" fill="#ffffff"/>
   <rect x="25.5" y="33.5" width="3059" height="500" fill="none" stroke="#000000" stroke-width="3.5" stroke-dasharray="14.5 9.5"/>
   <rect x="24" y="31" width="690" height="114" fill="#595959"/>
-  <text x="366" y="107.5" fill="#ffffff" text-anchor="middle" font-size="68" font-weight="700">对称密码</text>
+  <text x="366" y="107.5" fill="#ffffff" text-anchor="middle" font-size="68" font-weight="700">对称加密</text>
   <use href="#envelope" x="1156" y="69" width="121" height="91.4"/>
   <rect x="1295" y="84" width="327" height="61" rx="9" fill="#ffffff" stroke="#000000" stroke-width="4"/>
   <text x="1458.5" y="130.3" fill="#1a1a1a" text-anchor="middle" font-size="44">消息</text>

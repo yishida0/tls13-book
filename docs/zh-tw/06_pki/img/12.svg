@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 444" width="790" height="444" font-family="-apple-system, BlinkMacSystemFont, 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', sans-serif" font-size="14">
+  <rect width="790" height="444" fill="#ffffff"/>
+  <path d="M 170 52 V 432" fill="none" stroke="#999999" stroke-dasharray="4 4"/>
+  <rect x="95.0" y="16" width="150" height="36" fill="#ffffff" stroke="#999999"/>
+  <text x="170" y="39.0" fill="#333333" text-anchor="middle">憑證授權單位</text>
+  <path d="M 420 52 V 432" fill="none" stroke="#999999" stroke-dasharray="4 4"/>
+  <rect x="345.0" y="16" width="150" height="36" fill="#ffffff" stroke="#999999"/>
+  <text x="420" y="39.0" fill="#333333" text-anchor="middle">伺服器</text>
+  <path d="M 650 52 V 432" fill="none" stroke="#999999" stroke-dasharray="4 4"/>
+  <rect x="575.0" y="16" width="150" height="36" fill="#ffffff" stroke="#999999"/>
+  <text x="650" y="39.0" fill="#333333" text-anchor="middle">用戶端</text>
+  <rect x="550.0" y="68" width="200" height="44" fill="#ffffff" stroke="#999999"/>
+  <text x="650" y="86.0" fill="#333333" text-anchor="middle" font-size="13">事先持有</text>
+  <text x="650" y="104.0" fill="#333333" text-anchor="middle" font-size="13">憑證授權單位的公開金鑰</text>
+  <path d="M 12 122 H 778" fill="none" stroke="#cccccc"/>
+  <text x="12" y="140" fill="#333333" font-size="12">憑證的簽發</text>
+  <path d="M 12 238 H 778" fill="none" stroke="#cccccc"/>
+  <text x="12" y="256" fill="#333333" font-size="12">TLS交握</text>
+  <path d="M 420 150 H 179" fill="none" stroke="#333333" stroke-width="1.2"/>
+  <path d="M 171 150 L 181 145 L 181 155 Z" fill="#333333"/>
+  <text x="295.0" y="142" fill="#333333" text-anchor="middle" font-size="13">傳送名稱與公開金鑰提出申請</text>
+  <path d="M 170 212 H 411" fill="none" stroke="#333333" stroke-width="1.2"/>
+  <path d="M 419 212 L 409 207 L 409 217 Z" fill="#333333"/>
+  <text x="295.0" y="204" fill="#333333" text-anchor="middle" font-size="13">簽發以憑證授權單位私密金鑰簽章的憑證</text>
+  <text x="295.0" y="186" fill="#333333" text-anchor="middle" font-size="13">確認申請者是名稱的持有者，</text>
+  <path d="M 420 268 H 641" fill="none" stroke="#333333" stroke-width="1.2"/>
+  <path d="M 649 268 L 639 263 L 639 273 Z" fill="#333333"/>
+  <text x="535.0" y="260" fill="#333333" text-anchor="middle" font-size="13">Certificate（憑證）</text>
+  <path d="M 420 324 H 641" fill="none" stroke="#333333" stroke-width="1.2"/>
+  <path d="M 649 324 L 639 319 L 639 329 Z" fill="#333333"/>
+  <text x="535.0" y="316" fill="#333333" text-anchor="middle" font-size="13">（以伺服器私密金鑰產生的簽章）</text>
+  <text x="535.0" y="298" fill="#333333" text-anchor="middle" font-size="13">CertificateVerify</text>
+  <rect x="535.0" y="340" width="230" height="44" fill="#ffffff" stroke="#999999"/>
+  <text x="650" y="358.0" fill="#333333" text-anchor="middle" font-size="13">以憑證授權單位的公開金鑰</text>
+  <text x="650" y="376.0" fill="#333333" text-anchor="middle" font-size="13">驗證憑證的簽章</text>
+  <rect x="535.0" y="392" width="230" height="44" fill="#ffffff" stroke="#999999"/>
+  <text x="650" y="410.0" fill="#333333" text-anchor="middle" font-size="13">以憑證中的公開金鑰驗證</text>
+  <text x="650" y="428.0" fill="#333333" text-anchor="middle" font-size="13">CertificateVerify的簽章</text>
+</svg>

@@ -48,11 +48,11 @@
   <line x1="458" y1="332.5" x2="745" y2="332.5" stroke="#008c9d" stroke-width="2.5"/>
   <line x1="237.5" y1="501" x2="237.5" y2="579" stroke="#b80000" stroke-width="2.5"/>
   <rect x="17.5" y="154.5" width="441" height="76" fill="#ffffff" stroke="#4a4a4a"/>
-  <text x="238" y="202.4" fill="#1a1a1a" text-anchor="middle" font-size="29">公钥密码与密钥交换</text>
+  <text x="238" y="202.4" fill="#1a1a1a" text-anchor="middle" font-size="29">公钥密码与密钥共享</text>
   <rect x="17.5" y="294.5" width="441" height="77" fill="#ffffff" stroke="#4a4a4a"/>
   <text x="238" y="342.9" fill="#1a1a1a" text-anchor="middle" font-size="29">PKI、证书、数字签名</text>
   <rect x="17.5" y="425.5" width="441" height="76" fill="#ffffff" stroke="#4a4a4a"/>
-  <text x="238" y="473.4" fill="#1a1a1a" text-anchor="middle" font-size="29">对称密码与AEAD</text>
+  <text x="238" y="473.4" fill="#1a1a1a" text-anchor="middle" font-size="29">对称加密与AEAD</text>
   <rect x="30" y="579" width="415" height="85" rx="16" stroke="#b80000" fill="none" stroke-width="3" stroke-dasharray="22 10"/>
   <rect x="52.5" y="595.5" width="372" height="54" rx="8" fill="#ebebeb" stroke="#333333"/>
   <use href="#lock" x="63" y="598" width="35.8" height="46"/>

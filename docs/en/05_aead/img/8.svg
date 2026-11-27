@@ -11,13 +11,13 @@
   <rect width="1525" height="503" fill="#ffffff"/>
   <rect x="17.5" y="16.2" width="1486" height="470.5" fill="none" stroke="#3f3f3f" stroke-width="1.6" stroke-dasharray="6.3 4.7"/>
   <rect x="18" y="15.5" width="368" height="50" fill="#4f4f4f"/>
-  <text x="202" y="47.9" fill="#ffffff" text-anchor="middle" font-size="21.9" font-weight="700">AEAD (Authenticated Encryption)</text>
+  <text x="202" y="47.2" fill="#ffffff" text-anchor="middle" font-size="19.5" font-weight="700">AEAD (Authenticated Encryption)</text>
   <use href="#key" x="481" y="24" width="43" height="43"/>
   <text x="568.5" y="54" fill="#1a1a1a" text-anchor="end" font-size="17.6">: Key</text>
   <use href="#env" x="600" y="30" width="45" height="34"/>
   <text x="782.5" y="54" fill="#1a1a1a" text-anchor="end" font-size="17.6">: Message</text>
   <use href="#lockenv" x="813" y="28" width="50" height="38"/>
-  <text x="955.5" y="54" fill="#1a1a1a" text-anchor="end" font-size="17.6">: Ciphertext</text>
+  <text x="867" y="54" fill="#1a1a1a" text-anchor="start" font-size="16.5">: Ciphertext</text>
   <use href="#tag" x="975" y="24" width="46" height="46"/>
   <text x="1130.5" y="54" fill="#1a1a1a" text-anchor="end" font-size="17.6">: Auth tag</text>
   <rect x="343" y="107" width="217.5" height="266.5" rx="14" fill="none" stroke="#3f3f3f" stroke-width="1.6" stroke-dasharray="5 4.1"/>

@@ -43,7 +43,7 @@
   <use href="#lg-internet2" x="1264.8" y="319" width="78.4" height="58.5"/>
   <use href="#lg-esnet" x="1226.4" y="398" width="155.2" height="45.5"/>
   <rect x="1149" y="259" width="310" height="46" fill="#4f4f4f"/>
-  <text x="1304" y="288.4" fill="#ffffff" text-anchor="middle" font-size="17.7" font-weight="700">Research and education networks</text>
+  <text fill="#ffffff" text-anchor="middle" font-size="19" font-weight="700"><tspan x="1304" y="279">Research and education</tspan><tspan x="1304" y="300">networks</tspan></text>
   <rect x="22" y="519" width="344" height="186" rx="24" fill="none" stroke="#8c8c8c" stroke-width="1.65" stroke-dasharray="6.6 4.95"/>
   <use href="#lg-comcast" x="70.8" y="563" width="110.4" height="44.4"/>
   <use href="#lg-att" x="208" y="562.8" width="109.2" height="44.9"/>

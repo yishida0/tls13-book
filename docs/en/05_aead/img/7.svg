@@ -46,7 +46,7 @@
   <use href="#env" x="1166" y="177" width="72" height="54.4"/>
   <use href="#dog" x="1251" y="147" width="133" height="107"/>
   <use href="#key" x="1401" y="175" width="57" height="57"/>
-  <text x="537" y="308.5" fill="#1a1a1a" text-anchor="start" font-size="26.3">Compare the received MAC with</text>
-  <text x="537" y="342.2" fill="#1a1a1a" text-anchor="start" font-size="27">the computed MAC; if they match,</text>
-  <text x="537" y="375" fill="#1a1a1a" text-anchor="start" font-size="25">the message was not tampered with</text>
+  <text x="537" y="308.5" fill="#1a1a1a" text-anchor="start" font-size="23">Compare the received MAC with</text>
+  <text x="537" y="342.2" fill="#1a1a1a" text-anchor="start" font-size="23">the computed MAC; if they match,</text>
+  <text x="537" y="375" fill="#1a1a1a" text-anchor="start" font-size="23">the message was not tampered with</text>
 </svg>
