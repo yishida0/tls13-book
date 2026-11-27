@@ -12,8 +12,8 @@ Even so, understanding how TLS works is important for building and operating sec
 In this book, we implement a TLS 1.3 client from scratch in Go, and along the way we learn the structure of TLS, the flow of its processing, and the underlying technologies that support them.
 Through the implementation, we aim to understand how TLS protects communication at the level of the protocol's internal behavior.
 
-::: info Explanatory videos coming
-We plan to make videos that explain the contents of this book and add them to this page. Reading along with the videos makes the book easier to follow, so if you are about to start reading this book, you may also want to wait until the videos are added.
+::: info Explanatory videos (in Japanese)
+We plan to post explanatory videos of this book, recorded in Japanese, by March. The videos are in Japanese only. For other languages, please use YouTube's automatic translation of the subtitles.
 :::
 
 ## Notes
@@ -35,7 +35,6 @@ We plan to make videos that explain the contents of this book and add them to th
 If my master's thesis does not keep me too busy, I plan to add the following to the Japanese edition by the end of December.
 
 - More explanations of how the cryptographic techniques work
-- Explanatory videos (in Japanese)
 
 ## Acknowledgments
 
