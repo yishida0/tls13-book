@@ -210,7 +210,7 @@ func run() (err error) {
 			return err
 		}
 		if got := filepath.Base(fset.Position(obj.Pos()).Filename); got != r.file {
-			return fmt.Errorf("%s 没有定义在 %s 中，而是定义在 %s 中", r.old, r.file, got)
+			return fmt.Errorf("%s is not defined in %s but in %s", r.old, r.file, got)
 		}
 		newNames[obj] = r.new
 	}
@@ -245,7 +245,7 @@ func run() (err error) {
 	}
 
 	if _, _, _, _, err := check(results); err != nil {
-		return fmt.Errorf("改写后的代码无法编译: %w", err)
+		return fmt.Errorf("the rewritten code does not compile: %w", err)
 	}
 
 	for _, path := range paths {
@@ -255,7 +255,7 @@ func run() (err error) {
 		if err := os.WriteFile(path, results[path], 0o644); err != nil {
 			return err
 		}
-		fmt.Printf("%s: %d 处\n", path, len(edits[path]))
+		fmt.Printf("%s: %d replacements\n", path, len(edits[path]))
 	}
 	return nil
 }
@@ -288,14 +288,14 @@ func lookup(pkg *types.Package, name string) (obj types.Object, err error) {
 	typeName, member, found := strings.Cut(name, ".")
 	obj = pkg.Scope().Lookup(typeName)
 	if obj == nil {
-		return nil, fmt.Errorf("找不到 %s", name)
+		return nil, fmt.Errorf("%s not found", name)
 	}
 	if !found {
 		return obj, nil
 	}
 	obj, _, _ = types.LookupFieldOrMethod(obj.Type(), true, pkg, member)
 	if obj == nil {
-		return nil, fmt.Errorf("找不到 %s", name)
+		return nil, fmt.Errorf("%s not found", name)
 	}
 	return obj, nil
 }
@@ -318,16 +318,16 @@ func applyEdits(src []byte, edits []edit) (out []byte) {
 
 ```sh [终端]
 $ go run ./tool
-certificate.go: 20 处
-client_hello.go: 32 处
-common.go: 46 处
-conn.go: 33 处
-extensions.go: 48 处
-handshake.go: 25 处
-handshake_client.go: 101 处
-record.go: 34 处
-record_protection.go: 10 处
-server_hello.go: 36 处
+certificate.go: 20 replacements
+client_hello.go: 32 replacements
+common.go: 46 replacements
+conn.go: 33 replacements
+extensions.go: 48 replacements
+handshake.go: 25 replacements
+handshake_client.go: 101 replacements
+record.go: 34 replacements
+record_protection.go: 10 replacements
+server_hello.go: 36 replacements
 ```
 
 :::

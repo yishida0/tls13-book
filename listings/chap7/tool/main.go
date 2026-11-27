@@ -161,7 +161,7 @@ func run() (err error) {
 			return err
 		}
 		if got := filepath.Base(fset.Position(obj.Pos()).Filename); got != r.file {
-			return fmt.Errorf("%s は %s ではなく %s で定義されています", r.old, r.file, got)
+			return fmt.Errorf("%s is not defined in %s but in %s", r.old, r.file, got)
 		}
 		newNames[obj] = r.new
 	}
@@ -196,7 +196,7 @@ func run() (err error) {
 	}
 
 	if _, _, _, _, err := check(results); err != nil {
-		return fmt.Errorf("書き換えたあとのコードがコンパイルできません: %w", err)
+		return fmt.Errorf("the rewritten code does not compile: %w", err)
 	}
 
 	for _, path := range paths {
@@ -206,7 +206,7 @@ func run() (err error) {
 		if err := os.WriteFile(path, results[path], 0o644); err != nil {
 			return err
 		}
-		fmt.Printf("%s: %d か所\n", path, len(edits[path]))
+		fmt.Printf("%s: %d replacements\n", path, len(edits[path]))
 	}
 	return nil
 }
@@ -239,14 +239,14 @@ func lookup(pkg *types.Package, name string) (obj types.Object, err error) {
 	typeName, member, found := strings.Cut(name, ".")
 	obj = pkg.Scope().Lookup(typeName)
 	if obj == nil {
-		return nil, fmt.Errorf("%s が見つかりません", name)
+		return nil, fmt.Errorf("%s not found", name)
 	}
 	if !found {
 		return obj, nil
 	}
 	obj, _, _ = types.LookupFieldOrMethod(obj.Type(), true, pkg, member)
 	if obj == nil {
-		return nil, fmt.Errorf("%s が見つかりません", name)
+		return nil, fmt.Errorf("%s not found", name)
 	}
 	return obj, nil
 }
