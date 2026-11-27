@@ -26,6 +26,7 @@ TLS(Transport Layer Security)는 암호 기술을 사용해 통신의 기밀성,
 - 테스트의 망라성은 다루지 않으며, 실제 서버에 접속해 동작을 확인합니다.
 - 예제에서는 example.com에 접속하지만, TLS 1.3을 지원하는 사이트라면 임의의 호스트로 바꿀 수 있습니다.
 - 문장 작성에는 일부 LLM을 이용했습니다. 오류를 발견한 경우에는 RFC 등 원전을 우선해 주십시오.
+- 이 한국어판은 원서인 일본어판을 LLM으로 번역한 것입니다. 의미가 불분명하거나 일본어판과 다르게 보이는 경우에는 [일본어판](/)을 기준으로 해 주십시오.
 - 오탈자나 기술적인 오류를 발견하면 [issue](https://github.com/yishida0/tls13-book/issues)를 올리거나 [풀 리퀘스트](https://github.com/yishida0/tls13-book/pulls)를 보내 주시면 감사하겠습니다.
 - 이 책의 문장과 그림은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko), 코드는 [MIT License](https://github.com/yishida0/tls13-book/blob/main/LICENSE)로 공개합니다. MIT License의 대상은 저장소의 `listings/`에 있는 소스 코드와 본문 중의 코드 블록입니다.
 - RFC의 문장이나 다른 사람의 자료에 있는 그림 등 출처를 밝혀 인용한 것과 저자 이외의 사람이 만든 것은 이 책의 라이선스 대상이 아닙니다. 각 권리자의 조건을 따릅니다.
