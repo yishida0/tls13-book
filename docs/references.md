@@ -47,6 +47,7 @@
 - CA/Browser Forum. "Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates". https://cabforum.org/working-groups/server/baseline-requirements/documents/, (参照2026-08-17).
 - Mozilla. "Mozilla Included CA Certificate List". https://wiki.mozilla.org/CA/Included_Certificates, (参照2026-08-17).
 - Google. "Chrome Root Program Policy, Version 1.8". https://www.chromium.org/Home/chromium-security/root-ca-policy/, (参照2026-08-17).
+- デジタル庁. "マイナンバーカードに格納される公的個人認証サービスについて"（「公的個人認証サービス（JPKI）」ページ内の資料「電子証明書の種類」）. https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/1f2fb150-febe-4bee-b691-f02f68c4e8d4/e376536f/20221219_private-businessjpki-introduction_outline_02.pdf, (参照2026-08-17).
 - NPO法人日本ネットワークセキュリティ協会 電子署名ワーキンググループ. 『デジタル署名検証ガイドライン』第1.0版, 2021-03-31. https://www.jnsa.org/result/e-signature/data/e-signature-guideline_v1.0_20210331.pdf, (参照2026-08-17).
 - Gueron, S. "Intel Advanced Encryption Standard (AES) New Instructions Set". Intel Corporation, Revision 3.0, 2010. https://www.intel.com/content/dam/doc/white-paper/advanced-encryption-standard-new-instructions-set-paper.pdf, (参照2026-08-17).
 
