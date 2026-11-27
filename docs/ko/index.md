@@ -27,16 +27,15 @@ TLS(Transport Layer Security)는 암호 기술을 사용해 통신의 기밀성,
 - 예제에서는 example.com에 접속하지만, TLS 1.3을 지원하는 사이트라면 임의의 호스트로 바꿀 수 있습니다.
 - 문장 작성에는 일부 LLM을 이용했습니다. 오류를 발견한 경우에는 RFC 등 원전을 우선해 주십시오.
 - 오탈자나 기술적인 오류를 발견하면 [issue](https://github.com/yishida0/tls13-book/issues)를 올리거나 [풀 리퀘스트](https://github.com/yishida0/tls13-book/pulls)를 보내 주시면 감사하겠습니다.
-- 이 책의 문장과 그림은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja), 코드는 [MIT License](https://github.com/yishida0/tls13-book/blob/main/LICENSE)로 공개합니다. MIT License의 대상은 저장소의 `listings/`에 있는 소스 코드와 본문 중의 코드 블록입니다.
+- 이 책의 문장과 그림은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko), 코드는 [MIT License](https://github.com/yishida0/tls13-book/blob/main/LICENSE)로 공개합니다. MIT License의 대상은 저장소의 `listings/`에 있는 소스 코드와 본문 중의 코드 블록입니다.
 - RFC의 문장이나 다른 사람의 자료에 있는 그림 등 출처를 밝혀 인용한 것과 저자 이외의 사람이 만든 것은 이 책의 라이선스 대상이 아닙니다. 각 권리자의 조건을 따릅니다.
 
 ## 향후 업데이트 예정
 
-석사 논문으로 바쁘지 않다면 12월 말까지 다음 내용을 추가할 예정입니다.
+석사 논문으로 바쁘지 않다면 12월 말까지 일본어판에 다음 내용을 추가할 예정입니다.
 
-- 영어, 중국어 등으로의 번역
 - 암호 기술의 구조에 관한 해설 추가
-- 해설 동영상 제작
+- 해설 동영상 제작(일본어)
 
 ## 감사의 말
 

@@ -27,16 +27,15 @@ TLS（Transport Layer Security）是利用密码技术实现通信的机密性�
 - 示例中连接的是example.com，但只要是支持TLS 1.3的网站，都可以替换为任意主机。
 - 本书的部分文字借助了LLM撰写。如发现错误，请以RFC等原始文献为准。
 - 如发现错别字或技术错误，欢迎提交[issue](https://github.com/yishida0/tls13-book/issues)或发送[拉取请求](https://github.com/yishida0/tls13-book/pulls)。
-- 本书的文字和图片以[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)发布，代码以[MIT License](https://github.com/yishida0/tls13-book/blob/main/LICENSE)发布。MIT License的适用对象是仓库中`listings/`下的源代码以及正文中的代码块。
+- 本书的文字和图片以[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)发布，代码以[MIT License](https://github.com/yishida0/tls13-book/blob/main/LICENSE)发布。MIT License的适用对象是仓库中`listings/`下的源代码以及正文中的代码块。
 - RFC的文字、他人资料中的图片等注明出处引用的内容，以及非作者创作的内容，不在本书许可的范围内，遵循各自权利人的条件。
 
 ## 今后的更新计划
 
-如果硕士论文不太忙，计划在12月底之前添加以下内容。
+如果硕士论文不太忙，计划在12月底之前在日文版中添加以下内容。
 
-- 翻译为英语、中文等语言
 - 补充关于密码技术原理的讲解
-- 制作讲解视频
+- 制作讲解视频（日语）
 
 ## 致谢
 

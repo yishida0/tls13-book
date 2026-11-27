@@ -201,7 +201,6 @@
 - Wikimedia Commons. "File:SK Telecom Logo.svg". https://commons.wikimedia.org/wiki/File:SK_Telecom_Logo.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:KT Logo.svg". https://commons.wikimedia.org/wiki/File:KT_Logo.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:LG U+ CI.svg". https://commons.wikimedia.org/wiki/File:LG_U%2B_CI.svg, （访问日期：2026-11-27）.
-- Wikimedia Commons. "File:Kt cloud CI.png". https://commons.wikimedia.org/wiki/File:Kt_cloud_CI.png, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:Samsung SDS logo.svg". https://commons.wikimedia.org/wiki/File:Samsung_SDS_logo.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:Naver Logotype.svg". https://commons.wikimedia.org/wiki/File:Naver_Logotype.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:Kakao CI yellow.svg". https://commons.wikimedia.org/wiki/File:Kakao_CI_yellow.svg, （访问日期：2026-11-27）.
@@ -209,27 +208,23 @@
 - Wikimedia Commons. "File:TVING logo.svg". https://commons.wikimedia.org/wiki/File:TVING_logo.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:SK broadband CI (English).png". https://commons.wikimedia.org/wiki/File:SK_broadband_CI_(English).png, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:KINX.png". https://commons.wikimedia.org/wiki/File:KINX.png, （访问日期：2026-11-27）.
-- Wikimedia Commons. "File:LG헬로비전 로고.svg". https://commons.wikimedia.org/wiki/File:LG%ED%97%AC%EB%A1%9C%EB%B9%84%EC%A0%84_%EB%A1%9C%EA%B3%A0.svg, （访问日期：2026-11-27）.
+- NostalgiaY2K. "File:LG헬로비전 로고.svg". Wikimedia Commons. https://commons.wikimedia.org/wiki/File:LG%ED%97%AC%EB%A1%9C%EB%B9%84%EC%A0%84_%EB%A1%9C%EA%B3%A0.svg, （访问日期：2026-11-27）. 许可协议为[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)，已转换为PNG并缩小。
 - Wikimedia Commons. "File:DLIVE TV logo.svg". https://commons.wikimedia.org/wiki/File:DLIVE_TV_logo.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:KISA logo.svg". https://commons.wikimedia.org/wiki/File:KISA_logo.svg, （访问日期：2026-11-27）.
 
 ## 引言图（繁体中文版）中使用的徽标
 
 - Wikimedia Commons. "File:Chunghwa Telecom.svg". https://commons.wikimedia.org/wiki/File:Chunghwa_Telecom.svg, （访问日期：2026-11-27）.
-- Wikipedia. "File:Taiwan Mobile logo 2020.svg". https://zh.wikipedia.org/wiki/File:Taiwan_Mobile_logo_2020.svg, （访问日期：2026-11-27）.
-- Wikipedia. "File:FarEasTone 3rd Logo.svg". https://zh.wikipedia.org/wiki/File:FarEasTone_3rd_Logo.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:Amazon Web Services 2025.svg". https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_2025.svg, （访问日期：2026-11-10）.
 - Wikimedia Commons. "File:Microsoft Azure.svg". https://commons.wikimedia.org/wiki/File:Microsoft_Azure.svg, （访问日期：2026-11-10）.
 - Wikimedia Commons. "File:Google Cloud logo.svg". https://commons.wikimedia.org/wiki/File:Google_Cloud_logo.svg, （访问日期：2026-11-10）.
 - Wikimedia Commons. "File:KKBOX logo.svg". https://commons.wikimedia.org/wiki/File:KKBOX_logo.svg, （访问日期：2026-11-27）.
-- Wikipedia. "File:Bahamut Logo.svg". https://zh.wikipedia.org/wiki/File:Bahamut_Logo.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:PChome Online logo.svg". https://commons.wikimedia.org/wiki/File:PChome_Online_logo.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:Dcard Favicon x520.png". https://commons.wikimedia.org/wiki/File:Dcard_Favicon_x520.png, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:Akamai-2025.svg". https://commons.wikimedia.org/wiki/File:Akamai-2025.svg, （访问日期：2026-11-10）.
 - Wikimedia Commons. "File:Fastly logo.svg". https://commons.wikimedia.org/wiki/File:Fastly_logo.svg, （访问日期：2026-11-10）.
 - Wikimedia Commons. "File:Cloudflare Logo.svg". https://commons.wikimedia.org/wiki/File:Cloudflare_Logo.svg, （访问日期：2026-11-10）.
 - Wikimedia Commons. "File:Eutelsat OneWeb logo.svg". https://commons.wikimedia.org/wiki/File:Eutelsat_OneWeb_logo.svg, （访问日期：2026-11-27）.
-- Wikipedia. "File:Kbro logo.svg". https://zh.wikipedia.org/wiki/File:Kbro_logo.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:Homeplus Digital Company logo.svg". https://commons.wikimedia.org/wiki/File:Homeplus_Digital_Company_logo.svg, （访问日期：2026-11-27）.
 - Wikimedia Commons. "File:Iana-logo-homepage.svg". https://commons.wikimedia.org/wiki/File:Iana-logo-homepage.svg, （访问日期：2026-11-10）.
 - Wikipedia. "File:APNIC logo.svg". https://en.wikipedia.org/wiki/File:APNIC_logo.svg, （访问日期：2026-11-10）.

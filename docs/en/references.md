@@ -43,12 +43,12 @@
 
 ## Publications by Organizations and Companies
 
-- ITU-T. "X.509: Information technology - Open Systems Interconnection - The Directory: Public-key and attribute certificate frameworks". 2019. https://www.itu.int/rec/T-REC-X.509, (accessed2026-08-17).
-- CA/Browser Forum. "Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates". https://cabforum.org/working-groups/server/baseline-requirements/documents/, (accessed2026-08-17).
-- Mozilla. "Mozilla Included CA Certificate List". https://wiki.mozilla.org/CA/Included_Certificates, (accessed2026-08-17).
-- Google. "Chrome Root Program Policy, Version 1.8". https://www.chromium.org/Home/chromium-security/root-ca-policy/, (accessed2026-08-17).
-- NPO法人日本ネットワークセキュリティ協会 電子署名ワーキンググループ. 『デジタル署名検証ガイドライン』第1.0版, 2021-03-31. https://www.jnsa.org/result/e-signature/data/e-signature-guideline_v1.0_20210331.pdf, (accessed2026-08-17).
-- Gueron, S. "Intel Advanced Encryption Standard (AES) New Instructions Set". Intel Corporation, Revision 3.0, 2010. https://www.intel.com/content/dam/doc/white-paper/advanced-encryption-standard-new-instructions-set-paper.pdf, (accessed2026-08-17).
+- ITU-T. "X.509: Information technology - Open Systems Interconnection - The Directory: Public-key and attribute certificate frameworks". 2019. https://www.itu.int/rec/T-REC-X.509, (accessed 2026-08-17).
+- CA/Browser Forum. "Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates". https://cabforum.org/working-groups/server/baseline-requirements/documents/, (accessed 2026-08-17).
+- Mozilla. "Mozilla Included CA Certificate List". https://wiki.mozilla.org/CA/Included_Certificates, (accessed 2026-08-17).
+- Google. "Chrome Root Program Policy, Version 1.8". https://www.chromium.org/Home/chromium-security/root-ca-policy/, (accessed 2026-08-17).
+- NPO法人日本ネットワークセキュリティ協会 電子署名ワーキンググループ. 『デジタル署名検証ガイドライン』第1.0版, 2021-03-31. https://www.jnsa.org/result/e-signature/data/e-signature-guideline_v1.0_20210331.pdf, (accessed 2026-08-17).
+- Gueron, S. "Intel Advanced Encryption Standard (AES) New Instructions Set". Intel Corporation, Revision 3.0, 2010. https://www.intel.com/content/dam/doc/white-paper/advanced-encryption-standard-new-instructions-set-paper.pdf, (accessed 2026-08-17).
 
 ## Papers
 
@@ -63,31 +63,31 @@
 
 ## Articles
 
-- Microsoft. "X.509 公開キー証明書". Microsoft Learn. https://learn.microsoft.com/ja-jp/windows/win32/seccertenroll/about-x-509-public-key-certificates, (accessed2026-08-17).
-- Microsoft. "基本フィールド". Microsoft Learn. https://learn.microsoft.com/ja-jp/windows/win32/seccertenroll/about-basic-fields, (accessed2026-08-17).
-- Microsoft. "バージョン 3 の拡張機能". Microsoft Learn. https://learn.microsoft.com/ja-jp/windows/win32/seccertenroll/about-version-3-extensions, (accessed2026-08-17).
-- トラスト・ソフトウェア・システム. "電子証明書のデータ形式". https://www.trustss.co.jp/smnDataFormat410.html, (accessed2026-08-17).
-- tex2e. "TLS 1.3/暗号化通信". 晴耕雨読, 2021-08-01. https://tex2e.github.io/blog/protocol/1-intro, (accessed2026-08-17).
-- tex2e. "TLS 1.3/プロトコルの概要". 晴耕雨読, 2021-08-01. https://tex2e.github.io/blog/protocol/2-protocol, (accessed2026-08-17).
-- tex2e. "TLS 1.3/基本的なデータ構造". 晴耕雨読, 2021-08-01. https://tex2e.github.io/blog/protocol/3-struct, (accessed2026-08-17).
-- tex2e. "有限体上の楕円曲線の点集合". 晴耕雨読, 2019-02-22. https://tex2e.github.io/blog/crypto/point-of-elliptic-curve-over-GF, (accessed2026-08-17).
-- tex2e. "有限体上の楕円曲線上のスカラー倍算". 晴耕雨読, 2019-02-23. https://tex2e.github.io/blog/crypto/elliptic-curve-scala-mul, (accessed2026-08-17).
-- tex2e. "サーバ名がIPアドレスの場合の証明書作成 / サブジェクト代替名 (SAN) の設定方法". 晴耕雨読, 2022-10-21. https://tex2e.github.io/blog/protocol/certificate-with-ip-addr, (accessed2026-08-17).
-- 市原創. "組み込み技術者向けTLS1.3基礎解説（後編）：IoTでTLS1.3を活用すべき3つの理由". MONOist, 2018-10-10. https://monoist.itmedia.co.jp/mn/articles/1810/10/news005.html, (accessed2026-08-17).
+- Microsoft. "X.509 公開キー証明書". Microsoft Learn. https://learn.microsoft.com/ja-jp/windows/win32/seccertenroll/about-x-509-public-key-certificates, (accessed 2026-08-17).
+- Microsoft. "基本フィールド". Microsoft Learn. https://learn.microsoft.com/ja-jp/windows/win32/seccertenroll/about-basic-fields, (accessed 2026-08-17).
+- Microsoft. "バージョン 3 の拡張機能". Microsoft Learn. https://learn.microsoft.com/ja-jp/windows/win32/seccertenroll/about-version-3-extensions, (accessed 2026-08-17).
+- トラスト・ソフトウェア・システム. "電子証明書のデータ形式". https://www.trustss.co.jp/smnDataFormat410.html, (accessed 2026-08-17).
+- tex2e. "TLS 1.3/暗号化通信". 晴耕雨読, 2021-08-01. https://tex2e.github.io/blog/protocol/1-intro, (accessed 2026-08-17).
+- tex2e. "TLS 1.3/プロトコルの概要". 晴耕雨読, 2021-08-01. https://tex2e.github.io/blog/protocol/2-protocol, (accessed 2026-08-17).
+- tex2e. "TLS 1.3/基本的なデータ構造". 晴耕雨読, 2021-08-01. https://tex2e.github.io/blog/protocol/3-struct, (accessed 2026-08-17).
+- tex2e. "有限体上の楕円曲線の点集合". 晴耕雨読, 2019-02-22. https://tex2e.github.io/blog/crypto/point-of-elliptic-curve-over-GF, (accessed 2026-08-17).
+- tex2e. "有限体上の楕円曲線上のスカラー倍算". 晴耕雨読, 2019-02-23. https://tex2e.github.io/blog/crypto/elliptic-curve-scala-mul, (accessed 2026-08-17).
+- tex2e. "サーバ名がIPアドレスの場合の証明書作成 / サブジェクト代替名 (SAN) の設定方法". 晴耕雨読, 2022-10-21. https://tex2e.github.io/blog/protocol/certificate-with-ip-addr, (accessed 2026-08-17).
+- 市原創. "組み込み技術者向けTLS1.3基礎解説（後編）：IoTでTLS1.3を活用すべき3つの理由". MONOist, 2018-10-10. https://monoist.itmedia.co.jp/mn/articles/1810/10/news005.html, (accessed 2026-08-17).
 - satoken. "golangで作るTLS1.3プロトコル". Zenn, 2022-05-06. https://zenn.dev/satoken/articles/golang-tls1_3.
-- Jxck. "HTTPS 証明書クロニクル". blog.jxck.io, 2026-03-23. https://blog.jxck.io/entries/2026-03-23/https-certificate-chronicle.html, (accessed2026-09-20).
-- Wikipedia. "Block cipher mode of operation". https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation, (accessed2026-08-17).
-- Nuta, S. "Operating System in 1,000 Lines". https://operating-system-in-1000-lines.vercel.app/, (accessed2026-10-15).
+- Jxck. "HTTPS 証明書クロニクル". blog.jxck.io, 2026-03-23. https://blog.jxck.io/entries/2026-03-23/https-certificate-chronicle.html, (accessed 2026-09-20).
+- Wikipedia. "Block cipher mode of operation". https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation, (accessed 2026-08-17).
+- Nuta, S. "Operating System in 1,000 Lines". https://operating-system-in-1000-lines.vercel.app/, (accessed 2026-10-15).
 
 ## Talks and Podcasts
 
-- catatsuy. "#11 Let's Encryptは無料より自動化がすごい！証明書運用の知られざる世界". 八百万のOSS（ポッドキャスト）, 2026-07-14. https://podcasts.apple.com/cy/podcast/id1896371641?i=1000776773753, (accessed2026-09-20).
-- 大津繁樹. "TLS徹底演習". セキュリティ・キャンプ全国大会2016 集中講義, 2016-08-10. https://speakerdeck.com/shigeki/tlsche-di-yan-xi, (accessed2026-09-20).
+- catatsuy. "#11 Let's Encryptは無料より自動化がすごい！証明書運用の知られざる世界". 八百万のOSS（ポッドキャスト）, 2026-07-14. https://podcasts.apple.com/cy/podcast/id1896371641?i=1000776773753, (accessed 2026-09-20).
+- 大津繁樹. "TLS徹底演習". セキュリティ・キャンプ全国大会2016 集中講義, 2016-08-10. https://speakerdeck.com/shigeki/tlsche-di-yan-xi, (accessed 2026-09-20).
 - 太田芽衣. "セキュアな通信のしくみを学ぼう". セキュリティ・ミニキャンプ in 大阪 2024 専門講座, 2024-03-23. https://www.security-camp.or.jp/minicamp/osaka2024.html.
 
 ## Source Code
 
-- The Go Authors. "crypto/tls". Go標準ライブラリ. https://cs.opensource.google/go/go/+/refs/tags/go1.26.6:src/crypto/tls/, (accessed2026-08-17).
+- The Go Authors. "crypto/tls". Go標準ライブラリ. https://cs.opensource.google/go/go/+/refs/tags/go1.26.6:src/crypto/tls/, (accessed 2026-08-17).
 - sat0ken. "go-tcpip". GitHub. https://github.com/sat0ken/go-tcpip.
 
 ## Icons Used in the Figures
@@ -107,130 +107,125 @@
 
 ## Logos Used in the Introduction Figures
 
-- 株式会社NTTドコモ. "NTTドコモ". https://www.docomo.ne.jp/, (accessed2026-08-15).
-- 楽天モバイル株式会社. "楽天モバイル". https://network.mobile.rakuten.co.jp/, (accessed2026-08-15).
-- KDDI株式会社. "KDDI株式会社". https://www.kddi.com/, (accessed2026-08-15).
-- ソフトバンク株式会社. "ソフトバンク". https://www.softbank.jp/, (accessed2026-08-15).
-- Amazon Web Services, Inc. "AWS". https://aws.amazon.com/jp/, (accessed2026-08-15).
-- Microsoft Corporation. "Microsoft Azure". https://azure.microsoft.com/ja-jp/, (accessed2026-08-15).
-- Alibaba Cloud. "Alibaba Cloud". https://www.alibabacloud.com/ja, (accessed2026-08-15).
-- Google LLC. "Google Cloud". https://cloud.google.com/, (accessed2026-08-15).
-- さくらインターネット株式会社. "さくらインターネット". https://www.sakura.ad.jp/, (accessed2026-08-15).
-- Google LLC. "Google". https://about.google/, (accessed2026-08-15).
-- Meta Platforms, Inc. "Meta". https://about.meta.com/, (accessed2026-08-15).
-- Netflix, Inc. "Netflix". https://www.netflix.com/, (accessed2026-08-15).
-- ByteDance Ltd. "TikTok". https://www.tiktok.com/, (accessed2026-08-15).
-- NTTドコモビジネス株式会社. "NTTドコモビジネス". https://www.ntt.com/, (accessed2026-08-15).
-- BBIX株式会社. "BBIX株式会社". https://www.bbix.net/, (accessed2026-08-15).
-- インターネットマルチフィード株式会社. "JPNAP". https://www.jpnap.net/, (accessed2026-08-15).
-- 株式会社JPIX. "株式会社JPIX". https://www.jpix.ad.jp/, (accessed2026-08-15).
-- Akamai Technologies, Inc. "Akamai". https://www.akamai.com/ja, (accessed2026-08-15).
-- Cloudflare, Inc. "Cloudflare". https://www.cloudflare.com/, (accessed2026-08-15).
-- Fastly, Inc. "Fastly". https://www.fastly.com/, (accessed2026-08-15).
-- NTT株式会社. "NTT". https://group.ntt/jp/, (accessed2026-08-15).
-- ソニーネットワークコミュニケーションズ株式会社. "So-net". https://www.so-net.ne.jp/, (accessed2026-08-15).
-- Space Exploration Technologies Corp. "Starlink". https://www.starlink.com/, (accessed2026-08-15).
-- JCOM株式会社. "J:COM". https://www.jcom.co.jp/, (accessed2026-08-15).
-- WIDEプロジェクト. "WIDE Project". https://www.wide.ad.jp/, (accessed2026-08-15).
-- 国立情報学研究所. "学術情報ネットワークSINET6". https://www.sinet.ad.jp/, (accessed2026-08-15).
-- Internet Assigned Numbers Authority. "IANA". https://www.iana.org/, (accessed2026-08-15).
-- Asia Pacific Network Information Centre. "APNIC". https://www.apnic.net/, (accessed2026-08-15).
-- 一般社団法人日本ネットワークインフォメーションセンター. "JPNIC". https://www.nic.ad.jp/, (accessed2026-08-15).
+- 株式会社NTTドコモ. "NTTドコモ". https://www.docomo.ne.jp/, (accessed 2026-08-15).
+- 楽天モバイル株式会社. "楽天モバイル". https://network.mobile.rakuten.co.jp/, (accessed 2026-08-15).
+- KDDI株式会社. "KDDI株式会社". https://www.kddi.com/, (accessed 2026-08-15).
+- ソフトバンク株式会社. "ソフトバンク". https://www.softbank.jp/, (accessed 2026-08-15).
+- Amazon Web Services, Inc. "AWS". https://aws.amazon.com/jp/, (accessed 2026-08-15).
+- Microsoft Corporation. "Microsoft Azure". https://azure.microsoft.com/ja-jp/, (accessed 2026-08-15).
+- Alibaba Cloud. "Alibaba Cloud". https://www.alibabacloud.com/ja, (accessed 2026-08-15).
+- Google LLC. "Google Cloud". https://cloud.google.com/, (accessed 2026-08-15).
+- さくらインターネット株式会社. "さくらインターネット". https://www.sakura.ad.jp/, (accessed 2026-08-15).
+- Google LLC. "Google". https://about.google/, (accessed 2026-08-15).
+- Meta Platforms, Inc. "Meta". https://about.meta.com/, (accessed 2026-08-15).
+- Netflix, Inc. "Netflix". https://www.netflix.com/, (accessed 2026-08-15).
+- ByteDance Ltd. "TikTok". https://www.tiktok.com/, (accessed 2026-08-15).
+- NTTドコモビジネス株式会社. "NTTドコモビジネス". https://www.ntt.com/, (accessed 2026-08-15).
+- BBIX株式会社. "BBIX株式会社". https://www.bbix.net/, (accessed 2026-08-15).
+- インターネットマルチフィード株式会社. "JPNAP". https://www.jpnap.net/, (accessed 2026-08-15).
+- 株式会社JPIX. "株式会社JPIX". https://www.jpix.ad.jp/, (accessed 2026-08-15).
+- Akamai Technologies, Inc. "Akamai". https://www.akamai.com/ja, (accessed 2026-08-15).
+- Cloudflare, Inc. "Cloudflare". https://www.cloudflare.com/, (accessed 2026-08-15).
+- Fastly, Inc. "Fastly". https://www.fastly.com/, (accessed 2026-08-15).
+- NTT株式会社. "NTT". https://group.ntt/jp/, (accessed 2026-08-15).
+- ソニーネットワークコミュニケーションズ株式会社. "So-net". https://www.so-net.ne.jp/, (accessed 2026-08-15).
+- Space Exploration Technologies Corp. "Starlink". https://www.starlink.com/, (accessed 2026-08-15).
+- JCOM株式会社. "J:COM". https://www.jcom.co.jp/, (accessed 2026-08-15).
+- WIDEプロジェクト. "WIDE Project". https://www.wide.ad.jp/, (accessed 2026-08-15).
+- 国立情報学研究所. "学術情報ネットワークSINET6". https://www.sinet.ad.jp/, (accessed 2026-08-15).
+- Internet Assigned Numbers Authority. "IANA". https://www.iana.org/, (accessed 2026-08-15).
+- Asia Pacific Network Information Centre. "APNIC". https://www.apnic.net/, (accessed 2026-08-15).
+- 一般社団法人日本ネットワークインフォメーションセンター. "JPNIC". https://www.nic.ad.jp/, (accessed 2026-08-15).
 
 ## Logos Used in the Introduction Figures (English Version)
 
-- Wikimedia Commons. "File:Verizon 2024.svg". https://commons.wikimedia.org/wiki/File:Verizon_2024.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:AT&T logo 2016.svg". https://commons.wikimedia.org/wiki/File:AT%26T_logo_2016.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:T-Mobile logo 2022.svg". https://commons.wikimedia.org/wiki/File:T-Mobile_logo_2022.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Amazon Web Services 2025.svg". https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_2025.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Microsoft Azure.svg". https://commons.wikimedia.org/wiki/File:Microsoft_Azure.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Google Cloud logo.svg". https://commons.wikimedia.org/wiki/File:Google_Cloud_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Oracle logo.svg". https://commons.wikimedia.org/wiki/File:Oracle_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Google 2015 logo.svg". https://commons.wikimedia.org/wiki/File:Google_2015_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Meta Platforms Inc. logo.svg". https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Netflix 2015 logo.svg". https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:YouTube Logo 2017.svg". https://commons.wikimedia.org/wiki/File:YouTube_Logo_2017.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Equinix logo.svg". https://commons.wikimedia.org/wiki/File:Equinix_logo.svg, (accessed2026-11-10).
-- Wikipedia. "File:CoreSite logo.png". https://en.wikipedia.org/wiki/File:CoreSite_logo.png, (accessed2026-11-10).
-- Wikipedia. "File:Seattle Internet Exchange (logo).png". https://en.wikipedia.org/wiki/File:Seattle_Internet_Exchange_(logo).png, (accessed2026-11-10).
-- Wikimedia Commons. "File:Akamai-2025.svg". https://commons.wikimedia.org/wiki/File:Akamai-2025.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Cloudflare Logo.svg". https://commons.wikimedia.org/wiki/File:Cloudflare_Logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Fastly logo.svg". https://commons.wikimedia.org/wiki/File:Fastly_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Lumen Technologies logo.svg". https://commons.wikimedia.org/wiki/File:Lumen_Technologies_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Cogent Communications logo.svg". https://commons.wikimedia.org/wiki/File:Cogent_Communications_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Zayo Group logo.svg". https://commons.wikimedia.org/wiki/File:Zayo_Group_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Comcast.svg". https://commons.wikimedia.org/wiki/File:Comcast.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Charter Communications Logo.svg". https://commons.wikimedia.org/wiki/File:Charter_Communications_Logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Cox Communications Logo.svg". https://commons.wikimedia.org/wiki/File:Cox_Communications_Logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Starlink Logo.svg". https://commons.wikimedia.org/wiki/File:Starlink_Logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Viasat logo.svg". https://commons.wikimedia.org/wiki/File:Viasat_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Xfinity logo 2021.svg". https://commons.wikimedia.org/wiki/File:Xfinity_logo_2021.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Spectrum Logo.svg". https://commons.wikimedia.org/wiki/File:Spectrum_Logo.svg, (accessed2026-11-10).
-- Wikipedia. "File:Internet2 logo.svg". https://en.wikipedia.org/wiki/File:Internet2_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:New ESnet greater wordmark.png". https://commons.wikimedia.org/wiki/File:New_ESnet_greater_wordmark.png, (accessed2026-11-10).
-- Wikimedia Commons. "File:Iana-logo-homepage.svg". https://commons.wikimedia.org/wiki/File:Iana-logo-homepage.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Icann logo.svg". https://commons.wikimedia.org/wiki/File:Icann_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:ARIN logo 2026.svg". https://commons.wikimedia.org/wiki/File:ARIN_logo_2026.svg, (accessed2026-11-10).
+- Wikimedia Commons. "File:Verizon 2024.svg". https://commons.wikimedia.org/wiki/File:Verizon_2024.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:AT&T logo 2016.svg". https://commons.wikimedia.org/wiki/File:AT%26T_logo_2016.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:T-Mobile logo 2022.svg". https://commons.wikimedia.org/wiki/File:T-Mobile_logo_2022.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Amazon Web Services 2025.svg". https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_2025.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Microsoft Azure.svg". https://commons.wikimedia.org/wiki/File:Microsoft_Azure.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Google Cloud logo.svg". https://commons.wikimedia.org/wiki/File:Google_Cloud_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Oracle logo.svg". https://commons.wikimedia.org/wiki/File:Oracle_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Google 2015 logo.svg". https://commons.wikimedia.org/wiki/File:Google_2015_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Meta Platforms Inc. logo.svg". https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Netflix 2015 logo.svg". https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:YouTube Logo 2017.svg". https://commons.wikimedia.org/wiki/File:YouTube_Logo_2017.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Equinix logo.svg". https://commons.wikimedia.org/wiki/File:Equinix_logo.svg, (accessed 2026-11-10).
+- Wikipedia. "File:CoreSite logo.png". https://en.wikipedia.org/wiki/File:CoreSite_logo.png, (accessed 2026-11-10).
+- Wikipedia. "File:Seattle Internet Exchange (logo).png". https://en.wikipedia.org/wiki/File:Seattle_Internet_Exchange_(logo).png, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Akamai-2025.svg". https://commons.wikimedia.org/wiki/File:Akamai-2025.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Cloudflare Logo.svg". https://commons.wikimedia.org/wiki/File:Cloudflare_Logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Fastly logo.svg". https://commons.wikimedia.org/wiki/File:Fastly_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Lumen Technologies logo.svg". https://commons.wikimedia.org/wiki/File:Lumen_Technologies_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Cogent Communications logo.svg". https://commons.wikimedia.org/wiki/File:Cogent_Communications_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Zayo Group logo.svg". https://commons.wikimedia.org/wiki/File:Zayo_Group_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Comcast.svg". https://commons.wikimedia.org/wiki/File:Comcast.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Charter Communications Logo.svg". https://commons.wikimedia.org/wiki/File:Charter_Communications_Logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Cox Communications Logo.svg". https://commons.wikimedia.org/wiki/File:Cox_Communications_Logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Starlink Logo.svg". https://commons.wikimedia.org/wiki/File:Starlink_Logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Viasat logo.svg". https://commons.wikimedia.org/wiki/File:Viasat_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Xfinity logo 2021.svg". https://commons.wikimedia.org/wiki/File:Xfinity_logo_2021.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Spectrum Logo.svg". https://commons.wikimedia.org/wiki/File:Spectrum_Logo.svg, (accessed 2026-11-10).
+- Wikipedia. "File:Internet2 logo.svg". https://en.wikipedia.org/wiki/File:Internet2_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:New ESnet greater wordmark.png". https://commons.wikimedia.org/wiki/File:New_ESnet_greater_wordmark.png, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Iana-logo-homepage.svg". https://commons.wikimedia.org/wiki/File:Iana-logo-homepage.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Icann logo.svg". https://commons.wikimedia.org/wiki/File:Icann_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:ARIN logo 2026.svg". https://commons.wikimedia.org/wiki/File:ARIN_logo_2026.svg, (accessed 2026-11-10).
 
 ## Logos Used in the Introduction Figures (Chinese Version)
 
-- Wikipedia. "File:China Mobile logo (2019).svg". https://en.wikipedia.org/wiki/File:China_Mobile_logo_(2019).svg, (accessed2026-11-10).
-- Wikipedia. "File:China Unicom logo (2022).svg". https://en.wikipedia.org/wiki/File:China_Unicom_logo_(2022).svg, (accessed2026-11-10).
-- Wikipedia. "File:China Telecom Logo.svg". https://en.wikipedia.org/wiki/File:China_Telecom_Logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:AlibabaCloudLogo.svg". https://commons.wikimedia.org/wiki/File:AlibabaCloudLogo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Tencent Cloud Logo.svg". https://commons.wikimedia.org/wiki/File:Tencent_Cloud_Logo.svg, (accessed2026-11-10).
-- 华为云计算技术有限公司. "华为云". https://www.huaweicloud.com/, (accessed2026-11-10).
-- Wikimedia Commons. "File:Tencent Logo.svg". https://commons.wikimedia.org/wiki/File:Tencent_Logo.svg, (accessed2026-11-10).
-- Wikipedia. "File:Baidu.svg". https://en.wikipedia.org/wiki/File:Baidu.svg, (accessed2026-11-10).
-- Wikipedia. "File:Sina Weibo.svg". https://en.wikipedia.org/wiki/File:Sina_Weibo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Douyin wordmark.svg". https://commons.wikimedia.org/wiki/File:Douyin_wordmark.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Bilibili 2023.svg". https://commons.wikimedia.org/wiki/File:Bilibili_2023.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:IQIYI logo (2022).svg". https://commons.wikimedia.org/wiki/File:IQIYI_logo_(2022).svg, (accessed2026-11-10).
-- 中国教育和科研计算机网. "CERNET". https://www.edu.cn/, (accessed2026-11-10).
-- 中国科学院计算机网络信息中心. "中国科技网". https://www.cstnet.cn/, (accessed2026-11-10).
-- Wikipedia. "File:Wangsu Science & Technology logo.png". https://en.wikipedia.org/wiki/File:Wangsu_Science_%26_Technology_logo.png, (accessed2026-11-10).
-- 中国卫通集团股份有限公司. "中国卫通". http://www.chinasatcom.com/, (accessed2026-11-10).
-- 北京歌华传媒集团有限责任公司. "歌华传媒集团". https://www.gehua.com/, (accessed2026-11-10).
-- Wikipedia. "File:东方有线.gif". https://zh.wikipedia.org/wiki/File:%E4%B8%9C%E6%96%B9%E6%9C%89%E7%BA%BF.gif, (accessed2026-11-10).
-- Wikimedia Commons. "File:Iana-logo-homepage.svg". https://commons.wikimedia.org/wiki/File:Iana-logo-homepage.svg, (accessed2026-11-10).
-- Wikipedia. "File:APNIC logo.svg". https://en.wikipedia.org/wiki/File:APNIC_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:China Internet Network Information Center logo.svg". https://commons.wikimedia.org/wiki/File:China_Internet_Network_Information_Center_logo.svg, (accessed2026-11-10).
+- Wikipedia. "File:China Mobile logo (2019).svg". https://en.wikipedia.org/wiki/File:China_Mobile_logo_(2019).svg, (accessed 2026-11-10).
+- Wikipedia. "File:China Unicom logo (2022).svg". https://en.wikipedia.org/wiki/File:China_Unicom_logo_(2022).svg, (accessed 2026-11-10).
+- Wikipedia. "File:China Telecom Logo.svg". https://en.wikipedia.org/wiki/File:China_Telecom_Logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:AlibabaCloudLogo.svg". https://commons.wikimedia.org/wiki/File:AlibabaCloudLogo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Tencent Cloud Logo.svg". https://commons.wikimedia.org/wiki/File:Tencent_Cloud_Logo.svg, (accessed 2026-11-10).
+- 华为云计算技术有限公司. "华为云". https://www.huaweicloud.com/, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Tencent Logo.svg". https://commons.wikimedia.org/wiki/File:Tencent_Logo.svg, (accessed 2026-11-10).
+- Wikipedia. "File:Baidu.svg". https://en.wikipedia.org/wiki/File:Baidu.svg, (accessed 2026-11-10).
+- Wikipedia. "File:Sina Weibo.svg". https://en.wikipedia.org/wiki/File:Sina_Weibo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Douyin wordmark.svg". https://commons.wikimedia.org/wiki/File:Douyin_wordmark.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Bilibili 2023.svg". https://commons.wikimedia.org/wiki/File:Bilibili_2023.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:IQIYI logo (2022).svg". https://commons.wikimedia.org/wiki/File:IQIYI_logo_(2022).svg, (accessed 2026-11-10).
+- 中国教育和科研计算机网. "CERNET". https://www.edu.cn/, (accessed 2026-11-10).
+- 中国科学院计算机网络信息中心. "中国科技网". https://www.cstnet.cn/, (accessed 2026-11-10).
+- Wikipedia. "File:Wangsu Science & Technology logo.png". https://en.wikipedia.org/wiki/File:Wangsu_Science_%26_Technology_logo.png, (accessed 2026-11-10).
+- 中国卫通集团股份有限公司. "中国卫通". http://www.chinasatcom.com/, (accessed 2026-11-10).
+- 北京歌华传媒集团有限责任公司. "歌华传媒集团". https://www.gehua.com/, (accessed 2026-11-10).
+- Wikipedia. "File:东方有线.gif". https://zh.wikipedia.org/wiki/File:%E4%B8%9C%E6%96%B9%E6%9C%89%E7%BA%BF.gif, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Iana-logo-homepage.svg". https://commons.wikimedia.org/wiki/File:Iana-logo-homepage.svg, (accessed 2026-11-10).
+- Wikipedia. "File:APNIC logo.svg". https://en.wikipedia.org/wiki/File:APNIC_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:China Internet Network Information Center logo.svg". https://commons.wikimedia.org/wiki/File:China_Internet_Network_Information_Center_logo.svg, (accessed 2026-11-10).
 
 ## Logos Used in the Introduction Figures (Korean Version)
 
-- Wikimedia Commons. "File:SK Telecom Logo.svg". https://commons.wikimedia.org/wiki/File:SK_Telecom_Logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:KT Logo.svg". https://commons.wikimedia.org/wiki/File:KT_Logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:LG U+ CI.svg". https://commons.wikimedia.org/wiki/File:LG_U%2B_CI.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:Kt cloud CI.png". https://commons.wikimedia.org/wiki/File:Kt_cloud_CI.png, (accessed2026-11-27).
-- Wikimedia Commons. "File:Samsung SDS logo.svg". https://commons.wikimedia.org/wiki/File:Samsung_SDS_logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:Naver Logotype.svg". https://commons.wikimedia.org/wiki/File:Naver_Logotype.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:Kakao CI yellow.svg". https://commons.wikimedia.org/wiki/File:Kakao_CI_yellow.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:Coupang logo.svg". https://commons.wikimedia.org/wiki/File:Coupang_logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:TVING logo.svg". https://commons.wikimedia.org/wiki/File:TVING_logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:SK broadband CI (English).png". https://commons.wikimedia.org/wiki/File:SK_broadband_CI_(English).png, (accessed2026-11-27).
-- Wikimedia Commons. "File:KINX.png". https://commons.wikimedia.org/wiki/File:KINX.png, (accessed2026-11-27).
-- Wikimedia Commons. "File:LG헬로비전 로고.svg". https://commons.wikimedia.org/wiki/File:LG%ED%97%AC%EB%A1%9C%EB%B9%84%EC%A0%84_%EB%A1%9C%EA%B3%A0.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:DLIVE TV logo.svg". https://commons.wikimedia.org/wiki/File:DLIVE_TV_logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:KISA logo.svg". https://commons.wikimedia.org/wiki/File:KISA_logo.svg, (accessed2026-11-27).
+- Wikimedia Commons. "File:SK Telecom Logo.svg". https://commons.wikimedia.org/wiki/File:SK_Telecom_Logo.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:KT Logo.svg". https://commons.wikimedia.org/wiki/File:KT_Logo.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:LG U+ CI.svg". https://commons.wikimedia.org/wiki/File:LG_U%2B_CI.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:Samsung SDS logo.svg". https://commons.wikimedia.org/wiki/File:Samsung_SDS_logo.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:Naver Logotype.svg". https://commons.wikimedia.org/wiki/File:Naver_Logotype.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:Kakao CI yellow.svg". https://commons.wikimedia.org/wiki/File:Kakao_CI_yellow.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:Coupang logo.svg". https://commons.wikimedia.org/wiki/File:Coupang_logo.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:TVING logo.svg". https://commons.wikimedia.org/wiki/File:TVING_logo.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:SK broadband CI (English).png". https://commons.wikimedia.org/wiki/File:SK_broadband_CI_(English).png, (accessed 2026-11-27).
+- Wikimedia Commons. "File:KINX.png". https://commons.wikimedia.org/wiki/File:KINX.png, (accessed 2026-11-27).
+- NostalgiaY2K. "File:LG헬로비전 로고.svg". Wikimedia Commons. https://commons.wikimedia.org/wiki/File:LG%ED%97%AC%EB%A1%9C%EB%B9%84%EC%A0%84_%EB%A1%9C%EA%B3%A0.svg, (accessed 2026-11-27). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en); converted to PNG and scaled down.
+- Wikimedia Commons. "File:DLIVE TV logo.svg". https://commons.wikimedia.org/wiki/File:DLIVE_TV_logo.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:KISA logo.svg". https://commons.wikimedia.org/wiki/File:KISA_logo.svg, (accessed 2026-11-27).
 
 ## Logos Used in the Introduction Figures (Traditional Chinese Version)
 
-- Wikimedia Commons. "File:Chunghwa Telecom.svg". https://commons.wikimedia.org/wiki/File:Chunghwa_Telecom.svg, (accessed2026-11-27).
-- Wikipedia. "File:Taiwan Mobile logo 2020.svg". https://zh.wikipedia.org/wiki/File:Taiwan_Mobile_logo_2020.svg, (accessed2026-11-27).
-- Wikipedia. "File:FarEasTone 3rd Logo.svg". https://zh.wikipedia.org/wiki/File:FarEasTone_3rd_Logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:Amazon Web Services 2025.svg". https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_2025.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Microsoft Azure.svg". https://commons.wikimedia.org/wiki/File:Microsoft_Azure.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Google Cloud logo.svg". https://commons.wikimedia.org/wiki/File:Google_Cloud_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:KKBOX logo.svg". https://commons.wikimedia.org/wiki/File:KKBOX_logo.svg, (accessed2026-11-27).
-- Wikipedia. "File:Bahamut Logo.svg". https://zh.wikipedia.org/wiki/File:Bahamut_Logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:PChome Online logo.svg". https://commons.wikimedia.org/wiki/File:PChome_Online_logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:Dcard Favicon x520.png". https://commons.wikimedia.org/wiki/File:Dcard_Favicon_x520.png, (accessed2026-11-27).
-- Wikimedia Commons. "File:Akamai-2025.svg". https://commons.wikimedia.org/wiki/File:Akamai-2025.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Fastly logo.svg". https://commons.wikimedia.org/wiki/File:Fastly_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Cloudflare Logo.svg". https://commons.wikimedia.org/wiki/File:Cloudflare_Logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:Eutelsat OneWeb logo.svg". https://commons.wikimedia.org/wiki/File:Eutelsat_OneWeb_logo.svg, (accessed2026-11-27).
-- Wikipedia. "File:Kbro logo.svg". https://zh.wikipedia.org/wiki/File:Kbro_logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:Homeplus Digital Company logo.svg". https://commons.wikimedia.org/wiki/File:Homeplus_Digital_Company_logo.svg, (accessed2026-11-27).
-- Wikimedia Commons. "File:Iana-logo-homepage.svg". https://commons.wikimedia.org/wiki/File:Iana-logo-homepage.svg, (accessed2026-11-10).
-- Wikipedia. "File:APNIC logo.svg". https://en.wikipedia.org/wiki/File:APNIC_logo.svg, (accessed2026-11-10).
-- Wikimedia Commons. "File:TWNIC logo 2025.svg". https://commons.wikimedia.org/wiki/File:TWNIC_logo_2025.svg, (accessed2026-11-27).
+- Wikimedia Commons. "File:Chunghwa Telecom.svg". https://commons.wikimedia.org/wiki/File:Chunghwa_Telecom.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:Amazon Web Services 2025.svg". https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_2025.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Microsoft Azure.svg". https://commons.wikimedia.org/wiki/File:Microsoft_Azure.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Google Cloud logo.svg". https://commons.wikimedia.org/wiki/File:Google_Cloud_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:KKBOX logo.svg". https://commons.wikimedia.org/wiki/File:KKBOX_logo.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:PChome Online logo.svg". https://commons.wikimedia.org/wiki/File:PChome_Online_logo.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:Dcard Favicon x520.png". https://commons.wikimedia.org/wiki/File:Dcard_Favicon_x520.png, (accessed 2026-11-27).
+- Wikimedia Commons. "File:Akamai-2025.svg". https://commons.wikimedia.org/wiki/File:Akamai-2025.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Fastly logo.svg". https://commons.wikimedia.org/wiki/File:Fastly_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Cloudflare Logo.svg". https://commons.wikimedia.org/wiki/File:Cloudflare_Logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:Eutelsat OneWeb logo.svg". https://commons.wikimedia.org/wiki/File:Eutelsat_OneWeb_logo.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:Homeplus Digital Company logo.svg". https://commons.wikimedia.org/wiki/File:Homeplus_Digital_Company_logo.svg, (accessed 2026-11-27).
+- Wikimedia Commons. "File:Iana-logo-homepage.svg". https://commons.wikimedia.org/wiki/File:Iana-logo-homepage.svg, (accessed 2026-11-10).
+- Wikipedia. "File:APNIC logo.svg". https://en.wikipedia.org/wiki/File:APNIC_logo.svg, (accessed 2026-11-10).
+- Wikimedia Commons. "File:TWNIC logo 2025.svg". https://commons.wikimedia.org/wiki/File:TWNIC_logo_2025.svg, (accessed 2026-11-27).

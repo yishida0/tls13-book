@@ -27,16 +27,15 @@ We plan to make videos that explain the contents of this book and add them to th
 - The examples connect to example.com, but you can replace it with any host that supports TLS 1.3.
 - An LLM was used in part to write the text. If you notice an error, trust the primary sources such as the RFCs.
 - If you find typos or technical errors, we would appreciate it if you opened an [issue](https://github.com/yishida0/tls13-book/issues) or sent a [pull request](https://github.com/yishida0/tls13-book/pulls).
-- The text and figures of this book are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja), and the code under the [MIT License](https://github.com/yishida0/tls13-book/blob/main/LICENSE). The MIT License covers the source code in the repository's `listings/` directory and the code blocks in the text.
+- The text and figures of this book are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en), and the code under the [MIT License](https://github.com/yishida0/tls13-book/blob/main/LICENSE). The MIT License covers the source code in the repository's `listings/` directory and the code blocks in the text.
 - Material quoted with its source, such as RFC text and figures from other people's materials, and material created by anyone other than the author, is not covered by this book's licenses. Such material follows the terms of its respective rights holders.
 
 ## Planned Updates
 
-If my master's thesis does not keep me too busy, I plan to add the following by the end of December.
+If my master's thesis does not keep me too busy, I plan to add the following to the Japanese edition by the end of December.
 
-- Translations into English, Chinese, and other languages
 - More explanations of how the cryptographic techniques work
-- Explanatory videos
+- Explanatory videos (in Japanese)
 
 ## Acknowledgments
 
