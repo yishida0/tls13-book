@@ -21,7 +21,7 @@ RFC 9846对HKDF-Expand-Label的定义如下。
 >
 > 来源：[RFC 9846 §7.1 Key Schedule](https://datatracker.ietf.org/doc/html/rfc9846#section-7.1)
 
-HKDF-Expand-Label是把`HkdfLabel`转换为字节串，作为info传给HKDF-Expand的函数。我们按`hkdfLabel`结构体、`hkdfExpandLabel`函数的顺序来实现。
+HKDF-Expand-Label是把`HkdfLabel`转换为字节序列，作为info传给HKDF-Expand的函数。我们按`hkdfLabel`结构体、`hkdfExpandLabel`函数的顺序来实现。
 
 ### 实现HkdfLabel
 
@@ -57,7 +57,7 @@ func (l *hkdfLabel) marshal() []byte {
 
 ### 实现hkdfExpandLabel
 
-`hkdfExpandLabel`用`marshal`方法把`newHkdfLabel`创建的`hkdfLabel`结构体转换为字节串，再把该字节串作为`info`传给`hkdf.Expand`。`hkdf.Expand`以`string`类型接收`info`，但Go的`string`可以存放任意字节串，因此转换后内容不会改变。
+`hkdfExpandLabel`用`marshal`方法把`newHkdfLabel`创建的`hkdfLabel`结构体转换为字节序列，再把该字节序列作为`info`传给`hkdf.Expand`。`hkdf.Expand`以`string`类型接收`info`，但Go的`string`可以存放任意字节序列，因此转换后内容不会改变。
 
 ::: code-group
 
@@ -138,7 +138,7 @@ func deriveSecret(secret []byte, label string, transcriptHash []byte) []byte {
 
 ### 派生各级的秘密
 
-`deriveEarlySecret`、`deriveHandshakeSecret`、`deriveMainSecret`分别对应[Key Schedule的图](/zh-cn/04_keysched/schedule#派生树的全貌)中Early Secret、Handshake Secret、Main Secret这几级。Handshake Secret和Main Secret以从上一级秘密用`"derived"`生成的值作为salt进行Extract。`"derived"`的`Messages`为空，因此`context`传入空字节串的SHA-256。
+`deriveEarlySecret`、`deriveHandshakeSecret`、`deriveMainSecret`分别对应[Key Schedule的图](/zh-cn/04_keysched/schedule#派生树的全貌)中Early Secret、Handshake Secret、Main Secret这几级。Handshake Secret和Main Secret以从上一级秘密用`"derived"`生成的值作为salt进行Extract。`"derived"`的`Messages`为空，因此`context`传入空字节序列的SHA-256。
 
 ::: code-group
 

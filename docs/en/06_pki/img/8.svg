@@ -64,7 +64,7 @@
   <path d="M 126 267.5 L 261.1 267.5" fill="none" stroke="#3a7af2" stroke-width="6" stroke-linejoin="miter"/>
   <path d="M 287 267.5 L 250 281 L 260.4 267.5 L 250 254 Z" fill="#3a7af2"/>
   <rect x="62" y="436" width="161" height="31.5" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
-  <text x="142.5" y="459.5" fill="#000000" text-anchor="middle" font-size="21.5">Root certificate</text>
+  <text x="142.5" y="459.5" fill="#000000" text-anchor="middle" font-size="19.5">Root certificate</text>
   <rect x="260" y="518.5" width="115" height="31.5" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
   <text x="317.5" y="540.4" fill="#000000" text-anchor="middle" font-size="17">Private key A</text>
   <rect x="261" y="612.5" width="115.5" height="31.5" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
@@ -125,5 +125,5 @@
   <text x="899.5" y="394.3" fill="#000000" text-anchor="middle" font-size="24.4">Issue &amp; sign</text>
   <text x="102" y="525.7" fill="#000000" text-anchor="middle" font-size="19.9">Holds</text>
   <text x="693" y="532.7" fill="#000000" text-anchor="middle" font-size="19.9">Holds</text>
-  <text x="1216" y="633.3" fill="#000000" text-anchor="start" font-size="17.6">Certificate signing request</text>
+  <text x="1216" y="633.3" fill="#000000" text-anchor="start" font-size="16.5">Certificate signing request</text>
 </svg>

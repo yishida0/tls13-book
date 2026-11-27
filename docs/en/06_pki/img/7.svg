@@ -29,7 +29,7 @@
   <path d="M 1189 430 L 1189 542.5 L 729.5 542.5 L 729.5 504.9" fill="none" stroke="#949494" stroke-width="6" stroke-linejoin="miter"/>
   <path d="M 729.5 486 L 740 513 L 729.5 505.4 L 719 513 Z" fill="#949494"/>
   <rect x="74.5" y="146.5" width="238" height="46.5" rx="10" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
-  <text x="193.5" y="181.3" fill="#000000" text-anchor="middle" font-size="32">Root certificate</text>
+  <text x="193.5" y="181.3" fill="#000000" text-anchor="middle" font-size="28">Root certificate</text>
   <rect x="616.5" y="146.5" width="225" height="46" rx="10" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
   <text x="729" y="178.9" fill="#000000" text-anchor="middle" font-size="26">Intermediate cert.</text>
   <rect x="1039" y="146.5" width="300" height="46.5" rx="10" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>

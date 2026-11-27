@@ -191,7 +191,7 @@ func (hs *ClientHandshakeState) VerifyCertificate() error {
 
 ::: info 不发送中间证书的服务器
 
-如果服务器没有发送验证所需的中间证书，而客户端也没有持有该证书，就无法构建证书链，验证会失败。但是，浏览器和操作系统具有获取缺失的中间证书，或用本地保存的证书进行补全的机制。因此，即使是本书的客户端，在某些操作系统上验证也会成功。关于这些行为上的差异，笔者在文章“中間証明書に対する対応が各アプリケーションで異なる話”[^ishida2024-intermediate]和“macOS版cURLはcURLと証明書検証の仕様が異なる”[^ishida2024-macos-curl]中进行了说明。
+如果服务器没有发送验证所需的中间证书，而客户端也没有持有该证书，就无法构建证书链，验证会失败。但是，浏览器和操作系统具有获取缺失的中间证书，或用本地保存的证书进行补全的机制。因此，即使是本书的客户端，在某些操作系统上验证也会成功。关于这些行为上的差异，笔者在文章“中間証明書に対する対応が各アプリケーションで異なる話”（中间证书的处理方式因应用程序而异）[^ishida2024-intermediate]和“macOS版cURLはcURLと証明書検証の仕様が異なる”（macOS版cURL的证书验证规格与cURL不同）[^ishida2024-macos-curl]中进行了说明。
 
 :::
 
@@ -452,6 +452,6 @@ func (hs *ClientHandshakeState) ReadCertificateVerify() error {
 
 :::
 
-[^ishida2024-intermediate]: 石田優希, "中間証明書に対する対応が各アプリケーションで異なる話", さくらのナレッジ, 2024. [Web](https://knowledge.sakura.ad.jp/38997/)
+[^ishida2024-intermediate]: 石田優希, "中間証明書に対する対応が各アプリケーションで異なる話"（中间证书的处理方式因应用程序而异）, さくらのナレッジ, 2024. [Web](https://knowledge.sakura.ad.jp/38997/)
 
-[^ishida2024-macos-curl]: 石田優希, "macOS版cURLはcURLと証明書検証の仕様が異なる", さくらのナレッジ, 2024. [Web](https://knowledge.sakura.ad.jp/38985/)
+[^ishida2024-macos-curl]: 石田優希, "macOS版cURLはcURLと証明書検証の仕様が異なる"（macOS版cURL的证书验证规格与cURL不同）, さくらのナレッジ, 2024. [Web](https://knowledge.sakura.ad.jp/38985/)

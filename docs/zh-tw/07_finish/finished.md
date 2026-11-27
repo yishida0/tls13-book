@@ -137,7 +137,7 @@ func (c *Conn) writeRecord(rec *TLSPlaintext) (err error) {
 
 :::
 
-`writeRecord`方法在`out`欄位為`nil`時以明文直接傳送記錄，若已設定金鑰，則以`encrypt`加密後傳送。加密後的記錄在內層保有原本的種別，外層的種別則為application_data。與接收端的`readAndDecryptRecord`相同，傳送端也依金鑰的有無切換處理。
+`writeRecord`方法在`out`欄位為`nil`時以明文直接傳送記錄，若已設定金鑰，則以`encrypt`加密後傳送。加密後的記錄在內層保有原本的類型，外層的類型則為application_data。與接收端的`readAndDecryptRecord`相同，傳送端也依金鑰的有無切換處理。
 
 傳送ClientHello的`SendClientHello`也改為不再直接寫入TCP連線，而是透過`writeRecord`傳送。傳送ClientHello時`out`欄位為`nil`，因此ClientHello會以明文直接送出。
 
@@ -173,7 +173,7 @@ func (hs *ClientHandshakeState) WriteClientFinished() error {
 
 :::
 
-`WriteClientFinished`將從`client_handshake_traffic_secret`建立的`recordProtection`設定到`out`欄位，再以`writeRecord`傳送Finished。Finished會被加密，記錄內層的種別為handshake，外層的種別為application_data。
+`WriteClientFinished`將從`client_handshake_traffic_secret`建立的`recordProtection`設定到`out`欄位，再以`writeRecord`傳送Finished。Finished會被加密，記錄內層的類型為handshake，外層的類型為application_data。
 
 ### 切換到應用金鑰
 

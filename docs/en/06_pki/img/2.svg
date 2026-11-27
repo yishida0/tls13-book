@@ -61,9 +61,9 @@
   <path d="M 940.5 344.5 H 1254 A 10 10 0 0 1 1264 354.5 V 386.5 A 10 10 0 0 1 1254 396.5 H 1207 L 1176.5 419 L 1128 396.5 H 940.5 A 10 10 0 0 1 930.5 386.5 V 354.5 A 10 10 0 0 1 940.5 344.5 Z" fill="#ffffff" stroke="#4f4f4f" stroke-width="1.5" stroke-linejoin="round"/>
   <text x="1097" y="379.9" fill="#1a1a1a" text-anchor="middle">Is this certificate real?</text>
   <path d="M 178.5 527 H 264 L 248.5 512 L 397 527 H 728.5 A 10 10 0 0 1 738.5 537 V 592 A 10 10 0 0 1 728.5 602 H 178.5 A 10 10 0 0 1 168.5 592 V 537 A 10 10 0 0 1 178.5 527 Z" fill="#ffffff" stroke="#4f4f4f" stroke-width="1.5" stroke-linejoin="round"/>
-  <text x="453.5" y="558.9" fill="#1a1a1a" text-anchor="middle" font-size="21.3">I signed the message with my private key. The certificate</text>
-  <text x="453.5" y="584.4" fill="#1a1a1a" text-anchor="middle" font-size="21.3">is attached, so verify it with the public key</text>
+  <text x="453.5" y="558.9" fill="#1a1a1a" text-anchor="middle" font-size="21.3">I signed the message with my private key.</text>
+  <text x="453.5" y="584.4" fill="#1a1a1a" text-anchor="middle" font-size="21.3">Verify it with the public key in the certificate</text>
   <path d="M 811.5 515.5 H 1114 L 1206.5 498.5 L 1238 515.5 H 1318.5 A 10 10 0 0 1 1328.5 525.5 V 586.5 A 10 10 0 0 1 1318.5 596.5 H 811.5 A 10 10 0 0 1 801.5 586.5 V 525.5 A 10 10 0 0 1 811.5 515.5 Z" fill="#ffffff" stroke="#4f4f4f" stroke-width="1.5" stroke-linejoin="round"/>
-  <text x="1065" y="552.4" fill="#1a1a1a" text-anchor="middle" font-size="21.6">Now I know this really is example.com's certificate,</text>
-  <text x="1065" y="576.2" fill="#1a1a1a" text-anchor="middle" font-size="21.6">so I'll take the public key out and verify</text>
+  <text x="1065" y="552.4" fill="#1a1a1a" text-anchor="middle" font-size="21.6">This really is example.com's certificate,</text>
+  <text x="1065" y="576.2" fill="#1a1a1a" text-anchor="middle" font-size="21.6">so I'll verify with the public key in it</text>
 </svg>

@@ -122,7 +122,7 @@ func (cv *CertificateVerify) Verify(cert *x509.Certificate, transcriptHash []byt
 
 :::
 
-대응하는 서명 방식은 ClientHello의 `signature_algorithms` 확장에서 신고한 6개 중 `rsa_pkcs1_sha256`을 제외한 5개입니다. [RFC 9846 §4.3.3](https://datatracker.ietf.org/doc/html/rfc9846#section-4.3.3)은 `rsa_pkcs1_sha256`을 인증서 안의 서명에만 사용하는 방식으로 정하고 있어, 서버는 CertificateVerify의 서명에 사용할 수 없습니다. 이 책의 클라이언트는 인증서 안의 서명을 위해 `rsa_pkcs1_sha256`을 신고하고 있습니다. 5개 이외의 서명 방식이 도착했을 때는 에러를 반환합니다.
+대응하는 서명 방식은 ClientHello의 `signature_algorithms` 확장에서 신고한 6개 중 `rsa_pkcs1_sha256`을 제외한 5개입니다. [RFC 9846 §4.3.3](https://datatracker.ietf.org/doc/html/rfc9846#section-4.3.3)은 `rsa_pkcs1_sha256`을 인증서 안의 서명에만 사용하는 방식으로 정하고 있어, 서버는 CertificateVerify의 서명에 사용할 수 없습니다. 이 책의 클라이언트는 인증서 안의 서명을 위해 `rsa_pkcs1_sha256`을 신고하고 있습니다. 5개 이외의 서명 방식이 도착했을 때는 오류를 반환합니다.
 
 ### 공개키로 서명 검증하기
 

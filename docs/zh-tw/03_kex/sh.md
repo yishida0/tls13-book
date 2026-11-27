@@ -85,7 +85,7 @@ func readUint24Prefixed(b []byte) (value []byte, rest []byte, ok bool) {
 
 ### 實作結構體與剖析器
 
-首先，在`extensions.go`中加入讀取擴充的`UnmarshalExtensions`。擴充是「2位元組的種別 + 2位元組的長度 + 內容」的形式，因此要製作一個反覆讀取這個形式、轉成`Extension`切片的函式。
+首先，在`extensions.go`中加入讀取擴充的`UnmarshalExtensions`。擴充是「2位元組的類型 + 2位元組的長度 + 內容」的形式，因此要製作一個反覆讀取這個形式、轉成`Extension`切片的函式。
 
 ::: code-group
 
@@ -227,7 +227,7 @@ func (sh *ServerHello) KeyShare() (group NamedGroup, publicKey []byte, found boo
 
 ### 接收並剖析ServerHello
 
-刪除前一頁所寫、以`hex.Dump`顯示收到記錄的迴圈，換成讀取ServerHello的處理。首先以`ReadRecord`讀取1筆記錄，再以`UnmarshalHandshake`取出交握訊息。確認訊息種別是ServerHello之後，以`UnmarshalServerHello`剖析本體。
+刪除前一頁所寫、以`hex.Dump`顯示收到記錄的迴圈，換成讀取ServerHello的處理。首先以`ReadRecord`讀取1筆記錄，再以`UnmarshalHandshake`取出交握訊息。確認訊息類型是ServerHello之後，以`UnmarshalServerHello`剖析本體。
 
 ::: code-group
 

@@ -45,7 +45,7 @@ ClientHello、ServerHello、Certificate等屬於交握的訊息，會包裝在�
 
 ### 新增常數
 
-在`common.go`中加入種別的常數。一次定義本書會處理的6種。
+在`common.go`中加入類型的常數。一次定義本書會處理的6種。
 
 ::: code-group
 

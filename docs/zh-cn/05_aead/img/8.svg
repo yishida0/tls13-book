@@ -93,5 +93,5 @@
   <use href="#tag" x="609" y="301" width="54" height="54"/>
   <use href="#tag" x="830" y="308" width="55" height="55"/>
   <use href="#tag" x="1207" y="301" width="54.5" height="54.5"/>
-  <text x="46" y="469" fill="#c55252" text-anchor="start" font-size="23.5" font-weight="700">※ 假定发送方和接收方已共享（或导出）相同的密钥、Nonce和AAD</text>
+  <text x="46" y="469" fill="#c55252" text-anchor="start" font-size="23.5" font-weight="700">※ 假定发送方和接收方已共享（或派生）相同的密钥、Nonce和AAD</text>
 </svg>

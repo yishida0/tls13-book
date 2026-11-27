@@ -2,9 +2,9 @@
 
 ## 交握之後傳輸的內容
 
-交握完成之後，會收發以應用金鑰保護的記錄。加密記錄外層的種別是application_data，但解密後可以從TLSInnerPlaintext取出原本的種別。本書的用戶端收到的訊息主要是表1的3種。
+交握完成之後，會收發以應用金鑰保護的記錄。加密記錄外層的類型是application_data，但解密後可以從TLSInnerPlaintext取出原本的類型。本書的用戶端收到的訊息主要是表1的3種。
 
-| 內層的種別 | 內容 | 本書的處理方式 |
+| 內層的類型 | 內容 | 本書的處理方式 |
 |---|---|---|
 | application_data | HTTP等上層的資料 | 回傳給呼叫端 |
 | alert | 錯誤或斷線的通知 | 作為錯誤回傳 |
@@ -53,7 +53,7 @@ TLS規定一個記錄中可放入的明文最多為2<sup>14</sup>位元組，也
 >
 > 來源：[RFC 9846 §5.1 Record Layer](https://datatracker.ietf.org/doc/html/rfc9846#section-5.1)
 
-即使是要加密的記錄，原本明文資料的上限也是2<sup>14</sup>位元組。加密前的TLSInnerPlaintext還會加上1位元組的種別，因此[RFC 9846 §5.4 Record Padding](https://datatracker.ietf.org/doc/html/rfc9846#section-5.4)將包含填充在內的TLSInnerPlaintext整體長度定為最多2<sup>14</sup> + 1位元組。
+即使是要加密的記錄，原本明文資料的上限也是2<sup>14</sup>位元組。加密前的TLSInnerPlaintext還會加上1位元組的類型，因此[RFC 9846 §5.4 Record Padding](https://datatracker.ietf.org/doc/html/rfc9846#section-5.4)將包含填充在內的TLSInnerPlaintext整體長度定為最多2<sup>14</sup> + 1位元組。
 
 ### Write
 
@@ -76,7 +76,7 @@ func (c *Conn) Write(p []byte) (n int, err error) {
 
 :::
 
-`Write`方法將傳入的位元組序列分割為`maxPlaintextLen`以下的大小，並以`writeRecord`逐一傳送每個記錄。`writeRecord`以`out`欄位的應用金鑰加密，將外層的種別設為application_data後寫入。
+`Write`方法將傳入的位元組序列分割為`maxPlaintextLen`以下的大小，並以`writeRecord`逐一傳送每個記錄。`writeRecord`以`out`欄位的應用金鑰加密，將外層的類型設為application_data後寫入。
 
 `Write`方法回傳的`n`是成功寫入的位元組數。若途中寫入失敗，則回傳到那時為止已寫入的位元組數與錯誤。
 
@@ -128,9 +128,9 @@ func (c *Conn) Read(p []byte) (n int, err error) {
 
 :::
 
-記錄的接收與解密由已實作的`readAndDecryptRecord`負責。這個方法會跳過`change_cipher_spec`，以`in`欄位的應用金鑰解密後，回傳帶有內層種別與資料的`TLSPlaintext`。在已設定金鑰的狀態下收到明文記錄時，會回傳錯誤。
+記錄的接收與解密由已實作的`readAndDecryptRecord`負責。這個方法會跳過`change_cipher_spec`，以`in`欄位的應用金鑰解密後，回傳帶有內層類型與資料的`TLSPlaintext`。在已設定金鑰的狀態下收到明文記錄時，會回傳錯誤。
 
-在`Read`方法的`switch`中，收到application_data時將內容保存到`appDataBuf`，若是handshake則讀取後捨棄，進入下一個記錄。在這個階段不處理NewSessionTicket等交握後的訊息。包含alert在內的其他種別則視為錯誤。
+在`Read`方法的`switch`中，收到application_data時將內容保存到`appDataBuf`，若是handshake則讀取後捨棄，進入下一個記錄。在這個階段不處理NewSessionTicket等交握後的訊息。包含alert在內的其他類型則視為錯誤。
 
 `io.Reader`的`Read`不需要一次回傳整個記錄，只要回傳呼叫端的緩衝區`p`放得下的資料即可。因此，從`appDataBuf`複製`p`容納得下的部分，其餘則保留到下一次呼叫。當`appDataBuf`中還有尚未讀取的資料時，不讀取新的記錄。如此一來，就能吸收記錄的邊界與`Read`回傳資料的邊界之間的差異。
 
@@ -352,7 +352,7 @@ exit status 1
 
 :::
 
-畫面上顯示了來自伺服器的HTTP回應，可知已能收發應用資料。輸出最後的`unexpected record type 21`表示`Read`方法收到了種別21的alert，並將其作為錯誤回傳。由於HTTP請求加上了`Connection: close`，伺服器在傳送回應後會關閉連線。在這個例子中，`Read`無法處理伺服器此時送出的alert，`io.Copy`回傳錯誤，程式因而結束。
+畫面上顯示了來自伺服器的HTTP回應，可知已能收發應用資料。輸出最後的`unexpected record type 21`表示`Read`方法收到了類型21的alert，並將其作為錯誤回傳。由於HTTP請求加上了`Connection: close`，伺服器在傳送回應後會關閉連線。在這個例子中，`Read`無法處理伺服器此時送出的alert，`io.Copy`回傳錯誤，程式因而結束。
 
 ## 本頁撰寫的程式碼
 

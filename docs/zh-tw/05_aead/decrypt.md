@@ -101,7 +101,7 @@ func (c *Conn) readAndDecryptRecord() (rec *TLSPlaintext, err error) {
 
 :::
 
-本書會跳過為了與舊式中繼設備相容而傳送的change_cipher_spec記錄。`in`欄位為`nil`時，因為還沒有金鑰，直接回傳讀到的記錄。有金鑰時，以`decrypt`解密，並從TLSInnerPlaintext中的真正種別與內容重新建立`TLSPlaintext`。若有金鑰卻收到明文記錄，則視為錯誤。
+本書會跳過為了與舊式中繼設備相容而傳送的change_cipher_spec記錄。`in`欄位為`nil`時，因為還沒有金鑰，直接回傳讀到的記錄。有金鑰時，以`decrypt`解密，並從TLSInnerPlaintext中的真正類型與內容重新建立`TLSPlaintext`。若有金鑰卻收到明文記錄，則視為錯誤。
 
 ### 切出交握訊息
 
@@ -146,10 +146,10 @@ func handshakeBodyLen(buf []byte) (bodyLen int) {
 
 :::
 
-交握訊息的標頭是由1位元組的種別與3位元組的本體長度組成的4位元組。`hasCompleteHandshake`使用標頭所示的本體長度，確認緩衝區開頭是否已備齊整個訊息。`readHandshake`依以下順序處理。
+交握訊息的標頭是由1位元組的類型與3位元組的本體長度組成的4位元組。`hasCompleteHandshake`使用標頭所示的本體長度，確認緩衝區開頭是否已備齊整個訊息。`readHandshake`依以下順序處理。
 
 1. 以`hasCompleteHandshake`確認`handshakeBuf`中是否已備齊整個訊息。若已備齊，進入4。
-2. 以`readAndDecryptRecord`讀取一筆記錄，若有金鑰則解密。若種別不是handshake，則回傳錯誤。
+2. 以`readAndDecryptRecord`讀取一筆記錄，若有金鑰則解密。若類型不是handshake，則回傳錯誤。
 3. 將記錄的內容附加到`handshakeBuf`的末尾，回到1。
 4. 從`handshakeBuf`的開頭切出`n`位元組作為`raw`，並將該部分從緩衝區移除。
 5. 以`UnmarshalHandshake`剖析`raw`，回傳`msg`與`raw`。

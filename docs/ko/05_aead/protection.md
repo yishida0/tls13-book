@@ -8,7 +8,7 @@ AEAD에 넘기는 값을 구체적으로 어떻게 정할지는 사용하는 프
 
 | 입력 | 일반적인 의미 | TLS 1.3에서 넣는 값 |
 |---|---|---|
-| 키 | 송신자와 수신자가 공유하는 비밀 키 | traffic secret에서 유도하는 16바이트의 `[sender]_write_key` |
+| 키 | 송신자와 수신자가 공유하는 비밀키 | traffic secret에서 유도하는 16바이트의 `[sender]_write_key` |
 | nonce | 같은 키로는 두 번 다시 사용하지 않는 일회용 값 | traffic secret에서 유도하는 12바이트의 `[sender]_write_iv`와 시퀀스 번호의 XOR |
 | 평문 | 암호화할 데이터 | TLSInnerPlaintext |
 | AAD | 암호화는 하지 않지만 변조 탐지의 대상으로 삼는 데이터 | TLSCiphertext의 헤더 5바이트 |

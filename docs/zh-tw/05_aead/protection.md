@@ -139,7 +139,7 @@ TLS 1.3以TLSCiphertext的5位元組標頭作為AAD。
 
 ### 實作
 
-`additionalData`函式從記錄的種別、版本、長度組裝5位元組的標頭，作為AAD回傳。傳送時的種別為`0x17`，版本為`0x0303`。接收時，直接傳入收到的標頭值。若將收到的值替換為固定值，即使標頭遭到竄改，也不會反映在認證標籤的驗證上。
+`additionalData`函式從記錄的類型、版本、長度組裝5位元組的標頭，作為AAD回傳。傳送時的類型為`0x17`，版本為`0x0303`。接收時，直接傳入收到的標頭值。若將收到的值替換為固定值，即使標頭遭到竄改，也不會反映在認證標籤的驗證上。
 
 ::: code-group
 
@@ -157,7 +157,7 @@ func additionalData(contentType ContentType, version TLSVersion, length int) []b
 
 ## 實作解密與加密
 
-實作使用`Open`的`decrypt`，以及使用`Seal`的`encrypt`。`decrypt`接收含有標頭與密文的`TLSPlaintext`，回傳解密後的`tlsInnerPlaintext`。`encrypt`接收資料的種別與內容，回傳密文與認證標籤。
+實作使用`Open`的`decrypt`，以及使用`Seal`的`encrypt`。`decrypt`接收含有標頭與密文的`TLSPlaintext`，回傳解密後的`tlsInnerPlaintext`。`encrypt`接收資料的類型與內容，回傳密文與認證標籤。
 
 ::: code-group
 

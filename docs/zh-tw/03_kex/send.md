@@ -169,15 +169,15 @@ $ go run ./cmd
 00000ef0  85 5c 99 5b 7d eb 3a 26                           |.\.[}.:&|
 ```
 
-依序來看收到的3筆記錄吧。開頭的1位元組表示記錄的種別。
+依序來看收到的3筆記錄吧。開頭的1位元組表示記錄的類型。
 
 第1筆是`0x16`，也就是handshake。內容是ServerHello。下一頁會詳細檢視這個訊息的結構。
 
 第2筆是`0x14`，也就是change_cipher_spec。除去標頭後，內容只有`0x01`這1個位元組。change_cipher_spec記錄是為了讓TLS 1.3的通訊看起來像TLS 1.2、維持與舊網路設備的相容性而傳送的虛設記錄。在TLS 1.3中它不會用於切換加密，接收端不做處理直接捨棄。接收端要捨棄這點由[RFC 9846 §5](https://datatracker.ietf.org/doc/html/rfc9846#section-5)規定，傳送端傳送的條件則由[RFC 9846 §E.4](https://datatracker.ietf.org/doc/html/rfc9846#appendix-E.4)規定。
 
-第3筆是`0x17`，也就是application_data。不過，內容還不是應用程式資料。裡面裝的是EncryptedExtensions、Certificate、CertificateVerify、Finished等接在ServerHello之後、經過加密的交握訊息。
+第3筆是`0x17`，也就是application_data。不過，內容還不是應用資料。裡面裝的是EncryptedExtensions、Certificate、CertificateVerify、Finished等接在ServerHello之後、經過加密的交握訊息。
 
-在TLS 1.3中，加密記錄外側的種別為`0x17`（application_data）。實際訊息的種別也會被加密，因此只看外側的標頭，無法得知裡面裝的是什麼。
+在TLS 1.3中，加密記錄外側的類型為`0x17`（application_data）。實際訊息的類型也會被加密，因此只看外側的標頭，無法得知裡面裝的是什麼。
 
 目前還沒有解析ServerHello，也還沒有取出伺服器的公開金鑰。
 

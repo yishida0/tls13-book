@@ -30,7 +30,7 @@
 >
 > 來源：[RFC 9846 §4.3 Extensions](https://datatracker.ietf.org/doc/html/rfc9846#section-4.3)
 
-這是只有種別與內容的結構。`extension_data<0..2^16-1>`表示以2位元組Length作為前綴的可變長度資料，因此轉成位元組序列後就是「種別2位元組 + Length2位元組 + 內容」。`Marshal`就照這個形式組裝。
+這是只有類型與內容的結構。`extension_data<0..2^16-1>`表示以2位元組Length作為前綴的可變長度資料，因此轉成位元組序列後就是「類型2位元組 + Length2位元組 + 內容」。`Marshal`就照這個形式組裝。
 
 `extension_data`內容的結構依每個擴充而定。本書使用的5個擴充中，`server_name`由[RFC 6066 §3](https://datatracker.ietf.org/doc/html/rfc6066#section-3)定義，其餘4個由[RFC 9846 §4.3](https://datatracker.ietf.org/doc/html/rfc9846#section-4.3)的各節定義。圖1以本頁要實作的`server_name`擴充為例，排出放進ClientHello的20位元組。開頭的4位元組在任何擴充中都是相同的形式，`extension_data`中則放入`server_name`擴充的結構。`extension_data`中也有長度欄位，以長度包裝的形式形成了巢狀。
 
@@ -42,7 +42,7 @@
 
 ### 新增常數
 
-將擴充的種別，以及`signature_algorithms`中使用的簽章方式編號加入`common.go`。
+將擴充的類型，以及`signature_algorithms`中使用的簽章方式編號加入`common.go`。
 
 ::: code-group
 
@@ -161,7 +161,7 @@ HTTP有傳達連線目標主機名稱的`Host`標頭，但HTTP請求要在TLS連
 >
 > 來源：[RFC 6066 §3 Server Name Indication](https://datatracker.ietf.org/doc/html/rfc6066#section-3)
 
-`ServerName`是「名稱種別1位元組 + 主機名稱」。種別只定義了`host_name(0)`，因此直接寫入0。將組好的`ServerName`作為`ServerNameList`，以2位元組的Length包起來。
+`ServerName`是「名稱類型1位元組 + 主機名稱」。類型只定義了`host_name(0)`，因此直接寫入0。將組好的`ServerName`作為`ServerNameList`，以2位元組的Length包起來。
 
 ::: code-group
 

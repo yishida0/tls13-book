@@ -27,7 +27,7 @@ Alert是TLS用來向對方傳達錯誤或連線結束的訊息。
 >
 > 來源：[RFC 9846 §6 Alert Protocol](https://datatracker.ietf.org/doc/html/rfc9846#section-6)
 
-Alert是以各1位元組分別表示等級與種別、合計2位元組的訊息。`level`是為了與TLS 1.2以前的版本相容而保留的，TLS 1.3以`description`判斷警示的處理方式。種別有很多種，這裡分成傳達正常結束的`close_notify`，以及其他的錯誤通知來處理。
+Alert是以各1位元組分別表示等級與類型、合計2位元組的訊息。`level`是為了與TLS 1.2以前的版本相容而保留的，TLS 1.3以`description`判斷警示的處理方式。類型有很多種，這裡分成傳達正常結束的`close_notify`，以及其他的錯誤通知來處理。
 
 之所以需要`close_notify`，是因為僅憑TCP連線中斷，無法判斷對方是否已正確結束傳送。
 
@@ -43,7 +43,7 @@ Alert是以各1位元組分別表示等級與種別、合計2位元組的訊息�
 
 ### 實作讀寫Alert的處理
 
-在`alert.go`中實作表示Alert的`alert`結構體與讀寫用的函式，並在`common.go`中新增種別的常數。本書中定義常數的種別只有`close_notify`。
+在`alert.go`中實作表示Alert的`alert`結構體與讀寫用的函式，並在`common.go`中新增類型的常數。本書中定義常數的類型只有`close_notify`。
 
 ::: code-group
 
@@ -139,7 +139,7 @@ func (c *Conn) Close() error {
 
 :::
 
-`writeRecord`以設定在`out`欄位中的金鑰將警示加密後傳送。`out`為`nil`時代表尚未設定傳送用的金鑰，因此本書的`Close`方法不傳送警示，直接關閉TCP連線。使用AES-128-GCM且不加填充時，加密後的`close_notify`記錄是5位元組的標頭、2位元組的警示、1位元組的種別、16位元組的認證標籤，合計24位元組。
+`writeRecord`以設定在`out`欄位中的金鑰將警示加密後傳送。`out`為`nil`時代表尚未設定傳送用的金鑰，因此本書的`Close`方法不傳送警示，直接關閉TCP連線。使用AES-128-GCM且不加填充時，加密後的`close_notify`記錄是5位元組的標頭、2位元組的警示、1位元組的類型、16位元組的認證標籤，合計24位元組。
 
 ## 執行
 

@@ -228,7 +228,7 @@ func (hs *ClientHandshakeState) ReadCertificateVerify() error {
 
 :::
 
-[RFC 9846 §4](https://datatracker.ietf.org/doc/html/rfc9846#section-4)要求在收到與規定順序不同的訊息時中止交握。因此，各方法在取出的訊息種別與預期的種別不同時，會回傳錯誤。
+[RFC 9846 §4](https://datatracker.ietf.org/doc/html/rfc9846#section-4)要求在收到與規定順序不同的訊息時中止交握。因此，各方法在取出的訊息類型與預期的類型不同時，會回傳錯誤。
 
 ## 在main中執行
 
