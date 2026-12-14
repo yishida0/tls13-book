@@ -64,6 +64,7 @@ export default withMermaid(
       ["meta", { property: "og:type", content: "website" }],
       ["meta", { property: "og:image", content: `${siteUrl}/apple-touch-icon.png` }],
       ["meta", { name: "twitter:card", content: "summary" }],
+      ["meta", { name: "robots", content: "index, follow" }],
     ],
 
     transformPageData(pageData, { siteConfig }) {
