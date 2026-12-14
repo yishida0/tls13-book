@@ -379,6 +379,7 @@ const socialLinks: DefaultTheme.SocialLink[] = [
 type Ui = {
   label: string;
   htmlLang: string;
+  hreflang: string;
   ogLocale: string;
   title: string;
   description: string;
@@ -398,6 +399,7 @@ export const ui: Record<Lang, Ui> = {
   ja: {
     label: "日本語",
     htmlLang: "ja-JP",
+    hreflang: "ja",
     ogLocale: "ja_JP",
     title: "作って学ぶTLS 1.3",
     description: "Goでクライアントを実装しながら学ぶ",
@@ -415,6 +417,7 @@ export const ui: Record<Lang, Ui> = {
   en: {
     label: "English",
     htmlLang: "en-US",
+    hreflang: "en",
     ogLocale: "en_US",
     title: "Build Your Own TLS 1.3",
     description: "Learn TLS 1.3 by writing a client in Go",
@@ -432,6 +435,7 @@ export const ui: Record<Lang, Ui> = {
   ko: {
     label: "한국어",
     htmlLang: "ko-KR",
+    hreflang: "ko",
     ogLocale: "ko_KR",
     title: "만들며 배우는 TLS 1.3",
     description: "Go로 클라이언트를 구현하며 배우는 TLS 1.3",
@@ -449,6 +453,7 @@ export const ui: Record<Lang, Ui> = {
   "zh-cn": {
     label: "简体中文",
     htmlLang: "zh-CN",
+    hreflang: "zh-CN",
     ogLocale: "zh_CN",
     title: "动手实现TLS 1.3",
     description: "用Go实现客户端来学习TLS 1.3",
@@ -466,6 +471,7 @@ export const ui: Record<Lang, Ui> = {
   "zh-tw": {
     label: "繁體中文",
     htmlLang: "zh-TW",
+    hreflang: "zh-TW",
     ogLocale: "zh_TW",
     title: "動手實作TLS 1.3",
     description: "用Go實作用戶端來學習TLS 1.3",

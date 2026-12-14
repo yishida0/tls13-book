@@ -1,10 +1,10 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { defineConfig } from "vitepress";
 import { withMermaid } from "vitepress-plugin-mermaid";
 import footnote from "markdown-it-footnote";
 import { inlineSvg } from "./inlineSvg.ts";
-import { langOf, locales, ui } from "./i18n.ts";
+import { langOf, langs, locales, ui } from "./i18n.ts";
 
 const siteUrl = "https://tls13-book.doteyaki.dev";
 
@@ -80,7 +80,19 @@ export default withMermaid(
         ["meta", { property: "og:url", content: `${siteUrl}/${path}` }],
         ["meta", { property: "og:site_name", content: ui[lang].title }],
         ["meta", { property: "og:locale", content: ui[lang].ogLocale }],
+        ["link", { rel: "canonical", href: `${siteUrl}/${path}` }],
       );
+      const dirOf = (l: string) => (l === "ja" ? "" : `${l}/`);
+      const strip = (s: string) => s.slice(dirOf(lang).length);
+      const alternates = langs.filter((l) =>
+        existsSync(join(siteConfig.srcDir, dirOf(l) + strip(pageData.relativePath))),
+      );
+      if (alternates.length < 2) return;
+      const urlOf = (l: string) => `${siteUrl}/${dirOf(l)}${strip(path)}`;
+      for (const l of alternates) {
+        pageData.frontmatter.head.push(["link", { rel: "alternate", hreflang: ui[l].hreflang, href: urlOf(l) }]);
+      }
+      pageData.frontmatter.head.push(["link", { rel: "alternate", hreflang: "x-default", href: urlOf("ja") }]);
     },
 
     mermaid: {
